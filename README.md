@@ -51,6 +51,31 @@ Bez AI to jde taky:
 npm run nahled                      # náhled na http://localhost:8000
 ```
 
+## Pilot mimo Česko (například Vranje)
+
+Tento fork umožňuje základní mapu z globálních dat Overture Maps a terénu Terrarium.
+V `mesto.json` nastavte `"datovy_profil": "global"`; bez tohoto klíče zůstává výchozí český profil `"cuzk"`.
+`postav.sh` v globálním profilu vynechá české výškové modely, les z ortofota a ZABAGED.
+Použijte čistý checkout bez dat jiného města a bez českých obohacovacích souborů v `assets/` a `build/`.
+
+Pro první výřez centra použijte `novy_mesto.py "Vranje" --bbox LAT0,LON0,LAT1,LON1 --stred LAT,LON --max 1`.
+Souřadnice nejprve ověřte z otevřených dat; uložený `mesto.json.stred` má na rozdíl od argumentů pořadí `[lon, lat]`.
+Hledání hranice obce bez `--bbox` zatím zůstává omezené na Česko, ani `--dotaz "Vranje, Serbia"` tuto podmínku neobejde.
+Na Windows spusťte Python z `.venv\Scripts\python.exe` s `PYTHONUTF8=1` a stavbu přes `sh postav.sh`.
+Pokud instalace Chromia pro Playwright nefunguje, renderer může použít již nainstalovaný Chromium/Edge:
+nastavte `IZO_CHROMIUM` na úplnou cestu k jeho spustitelnému souboru (v PowerShellu například
+`$env:IZO_CHROMIUM = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'`). Bez této proměnné
+se způsob výběru prohlížeče nemění; kompatibilitu konkrétního prohlížeče ověřte renderem.
+
+Nejprve ověřte pokrytí budov a ulic Overture. Pokud místní měření chybí, výšky a střechy budou částečně
+odhadované, zeleň bude podle globálních dat a terén hrubší než český DMR. Rozlišení renderu 0,2 m/pixel
+není přesností zdrojových dat. Popis mapy i zdroje tuto skutečnost uvádějí; před zveřejněním mapu zkontrolujte.
+
+Srbské ortofoto nabízí [RGZ/GeoSrbija](https://www.rgz.gov.rs/digitalni-ortofoto), ale veřejné zobrazení
+neznamená právo snímky stáhnout a použít pro odvozenou mapu. Ověřte licenci, pokrytí a datum snímkování.
+[DTM](https://www.rgz.gov.rs/digitalni-model-terena) popisuje terén; pro měření budov je navíc potřeba
+povrchový model nebo vhodný LiDAR. Globální profil tyto srbské zdroje nestahuje ani za ně neobjednává přístup.
+
 ## Základní, nebo detailní rozlišení
 
 Mapa v prohlížeči není živé 3D, ale předem vykreslené obrázky (dlaždice). Rozlišení určuje, kolik metrů ukazuje jeden

@@ -5,6 +5,9 @@ import numpy as np
 # Město: mesto.json (vyrobí ho novy_mesto.py), jiný soubor přes proměnnou IZO_MESTO
 _SOUBOR = os.environ.get('IZO_MESTO', 'mesto.json')
 MESTO = json.load(open(_SOUBOR, encoding='utf-8'))
+DATA_PROFILE = MESTO.get('datovy_profil', 'cuzk')
+if DATA_PROFILE not in ('cuzk', 'global'):
+    raise SystemExit(f'{_SOUBOR}: "datovy_profil" má být "cuzk" nebo "global", ne {DATA_PROFILE!r}')
 # chybějící klíč by jinak skončil holým KeyError, chybějící čtverec (0, 0) až po hodinách renderu v dzi.py
 _chybi = [k for k in ('stred', 'href', 'dno', 'ctverce') if MESTO.get(k) is None]
 if _chybi:
