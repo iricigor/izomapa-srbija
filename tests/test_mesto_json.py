@@ -1,5 +1,8 @@
-import json, os, shutil, subprocess, sys, tempfile, unittest
+import contextlib, io, json, os, runpy, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
+from unittest.mock import patch
+from urllib.parse import parse_qs, urlparse
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 VZOR = json.loads((ROOT / 'priklady/mesto.json').read_text(encoding='utf-8'))
@@ -37,6 +40,42 @@ class GeoTest(unittest.TestCase):
         self.chyba({**VZOR, 'ctverce': VZOR['ctverce'] + [[1, 0]]}, '(1, 0)')
 
 
+class NovyMestoTest(unittest.TestCase):
+    def test_zeme_a_vyrez(self):
+        with contextlib.ExitStack() as stack:
+            td = stack.enter_context(tempfile.TemporaryDirectory())
+            stack.callback(os.chdir, os.getcwd()); os.chdir(td)
+            im = io.BytesIO(); Image.new('RGB', (256, 256), (129, 200, 0)).save(im, format='PNG')
+            hit = {'display_name': 'Prijepolje, Serbia', 'lat': '43.39', 'lon': '19.65',
+                   'class': 'boundary', 'geojson': {'type': 'Polygon', 'coordinates': [
+                       [[19.645, 43.385], [19.655, 43.385], [19.655, 43.395], [19.645, 43.395], [19.645, 43.385]]]}}
+            queries = []
+
+            def get(request, timeout):
+                if 'nominatim' in request.full_url:
+                    queries.append(parse_qs(urlparse(request.full_url).query))
+                    return io.BytesIO(json.dumps([hit]).encode())
+                return io.BytesIO(im.getvalue())
+
+            with patch('sys.argv', ['novy_mesto.py', 'Prijepolje', '--country', 'rs', '--max', '1', '--detailni']), \
+                 patch('urllib.request.urlopen', side_effect=get), patch('sys.stdout', new_callable=io.StringIO):
+                runpy.run_path(str(ROOT / 'novy_mesto.py'), run_name='__main__')
+            m = json.loads(Path('mesto.json').read_text(encoding='utf-8'))
+            self.assertEqual(queries[0]['countrycodes'], ['rs'])
+            self.assertEqual(queries[0]['q'], ['Prijepolje'])
+            self.assertEqual(m['country'], 'rs')
+            self.assertEqual(m['ctverce'], [[0, 0]])
+            self.assertEqual(m['rozliseni'], 'detailni')
+            self.assertEqual(m['h1'][0], 'Izometrijska mapa')
+
+    def test_neplatna_zeme(self):
+        with tempfile.TemporaryDirectory() as td:
+            r = subprocess.run([sys.executable, str(ROOT / 'novy_mesto.py'), 'Prijepolje', '--country', 'Serbia'],
+                               cwd=td, env=ENV, capture_output=True, text=True, encoding='utf-8')
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn('--country', r.stderr)
+
+
 class BuildHtmlTest(unittest.TestCase):
     def postav(self, m):
         td = tempfile.TemporaryDirectory(); self.addCleanup(td.cleanup); d = Path(td.name)
@@ -59,14 +98,43 @@ class BuildHtmlTest(unittest.TestCase):
         self.assertIn('<a href="https://example.cz/pasport" target="_blank" rel="noopener">https://example.cz/pasport</a>', page)
         self.assertIn('<a href="https://example.cz/tm" target="_blank" rel="noopener">Technická mapa</a>', page)
 
+    def test_zahranicni_zdroje(self):
+        r, page = self.postav({**VZOR, 'country': 'rs'})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertNotIn('geoportal.cuzk.cz', page)
+        self.assertNotIn('ČÚZK', page)
+        self.assertIn('su procene', page)
+        self.assertIn('<html lang="sr-Latn">', page)
+        self.assertIn('OpenStreetMap</a> (ODbL)', page)
+        r, page = self.postav(VZOR)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn('geoportal.cuzk.cz', page)
+
     def test_zdroj_mhd(self):
         mhd = {'gtfs': 'https://example.cz/gtfs.zip', 'zdroj': 'DPMX'}
         r, page = self.postav({**VZOR, 'mhd': {**mhd, 'zdroj_url': 'https://example.cz/'}})
         self.assertEqual(r.returncode, 0, r.stderr)
-        self.assertIn('jízdní řády MHD © <a href="https://example.cz/" target="_blank" rel="noopener">DPMX</a>', page)
+        self.assertIn('red vožnje javnog prevoza © <a href="https://example.cz/" target="_blank" rel="noopener">DPMX</a>', page)
         r, page = self.postav({**VZOR, 'mhd': mhd})        # bez zdroj_url: dřív KeyError
         self.assertEqual(r.returncode, 0, r.stderr)
-        self.assertIn('jízdní řády MHD © DPMX', page)
+        self.assertIn('red vožnje javnog prevoza © DPMX', page)
+
+    def test_srpska_stranica_i_ocuvani_podaci(self):
+        m = {**VZOR, 'nazev': 'Prijepolje', 'titulek': 'Izometrijska mapa Prijepolje',
+             'h1': ['Izometrijska mapa', 'Prijepolje'], 'podtitul': 'Prijepolje — otvoreni podaci',
+             'popis': 'Priče o mestima: Čaršija & Šarampov', 'pocasi': True, 'vitr': True, 'letadla': True}
+        r, page = self.postav(m)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for text in ('<html lang="sr-Latn">', '"inLanguage": "sr-Latn"', 'content="sr_RS"',
+                     '>Pretraga</label>', '>Godišnje doba</p>', '>Proleće</button>',
+                     'placeholder="Ulica, adresa ili mesto"', 'aria-label="Podeli ovaj pogled"',
+                     '> Dim iz&nbsp;dimnjaka</label>', '>Prijavi netačnost</summary>',
+                     'vremenske prilike i vetar ©', ', avioni ©',
+                     'Prijepolje — otvoreni podaci', 'Čaršija &amp; Šarampov',
+                     'href="https://github.com/adamklatovsky/izomapa"', 'OpenStreetMap', 'CC BY 4.0'):
+            with self.subTest(text=text): self.assertIn(text, page)
+        for text in ('>Hledat<', '>Roční období<', '>Načítám mapu…<', 'aria-label="Zavřít"'):
+            self.assertNotIn(text, page)
 
 
 if __name__ == '__main__': unittest.main()

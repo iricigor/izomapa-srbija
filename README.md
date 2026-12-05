@@ -1,5 +1,22 @@
 # izomapa
 
+## Srbská verze rozhraní
+
+Tento fork generuje ovládání mapy, nápovědu, karty budov a hlášky v **srbské latince** (`sr-Latn`).
+Překlady jsou v `web/app.html`, `web/js/` a `build_html.py`; nejde o ruční úpravu vygenerovaného `site/index.html`.
+Názvy míst, adresy, vlastní příběhy a texty doplňků zůstávají v původních datech. Texty města (`titulek`, `h1`,
+`podtitul`, `popis`) v existujícím `mesto.json` přeložte zvlášť; nové město je dostane srbsky.
+Kredit autora a odkazy na zdroje dat zůstávají zachované. Překlad rozhraní nemění dostupnost geografických dat.
+
+Po aktualizaci obnovte HTML, bez stahování dat nebo nového renderu:
+
+```powershell
+$env:PYTHONUTF8 = '1'
+.\.venv\Scripts\python.exe .\build_html.py
+```
+
+Pokud používáte hlášení nepřesností, aktualizujte také server z `hlaseni/`, aby vracel srbské chybové zprávy.
+
 Izometrická pixel-art mapa českého města z otevřených dat, ve stylu SimCity 2000. Celé město s budovami, výškami
 změřenými laserem, lesy, poli, ročními obdobími, nocí, počasím a MHD podle jízdních řádů.
 
@@ -51,6 +68,23 @@ Bez AI to jde taky:
 npm run nahled                      # náhled na http://localhost:8000
 ```
 
+### Experimental maps outside Czechia
+
+Use `--country` with a two-letter country code (for example `--country rs` for Serbia).
+For a small, fixed central square, use `--bbox` and `--stred` (latitude, longitude),
+with a bounding box contained within 1,150 metres of the centre and `--max 1`.
+Add `--detailni` for detailed resolution.
+
+The generated `mesto.json` records `country`; `postav.sh` skips Czech-only elevation,
+orthophoto and ZABAGED processing outside `cz`. Existing configurations without
+`country` retain the Czech workflow. These prototypes use Overture Maps and global
+Terrarium terrain. Building heights, roofs and vegetation are approximate, not
+surveyed. Detailed pixels do not improve the accuracy of the source data.
+Do not reuse Czech-derived assets from another map. Additional local datasets
+require separate integration and permission to use them.
+On Windows, rendering and `nastroje/vykon.mjs` use the full Chromium installed by Playwright, with
+Direct3D 11, rather than the separate headless-shell binary.
+
 ## Základní, nebo detailní rozlišení
 
 Mapa v prohlížeči není živé 3D, ale předem vykreslené obrázky (dlaždice). Rozlišení určuje, kolik metrů ukazuje jeden
@@ -83,6 +117,9 @@ Když si nejste jistí, začněte základním. Přepnout jde kdykoli, jen se cel
 nestahují).
 
 ## K čemu se to hodí
+
+Volitelný doplněk [Žáby](doplnky/zaby/README.md) přidá ilustrační pixelová zvířata u rybníků a jezer
+nebo na ručně zadaných místech u mokřadů, bez nového renderu dlaždic.
 
 - hravá mapa obce na web města, infocentra, školy nebo spolku,
 - výstava, kronika, výuka zeměpisu a místní historie,
