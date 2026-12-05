@@ -1,5 +1,8 @@
-import json, os, shutil, subprocess, sys, tempfile, unittest
+import contextlib, io, json, os, runpy, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
+from unittest.mock import patch
+from urllib.parse import parse_qs, urlparse
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 VZOR = json.loads((ROOT / 'priklady/mesto.json').read_text(encoding='utf-8'))
@@ -37,6 +40,41 @@ class GeoTest(unittest.TestCase):
         self.chyba({**VZOR, 'ctverce': VZOR['ctverce'] + [[1, 0]]}, '(1, 0)')
 
 
+class NovyMestoTest(unittest.TestCase):
+    def test_zeme_a_vyrez(self):
+        with contextlib.ExitStack() as stack:
+            td = stack.enter_context(tempfile.TemporaryDirectory())
+            stack.callback(os.chdir, os.getcwd()); os.chdir(td)
+            im = io.BytesIO(); Image.new('RGB', (256, 256), (129, 200, 0)).save(im, format='PNG')
+            hit = {'display_name': 'Prijepolje, Serbia', 'lat': '43.39', 'lon': '19.65',
+                   'class': 'boundary', 'geojson': {'type': 'Polygon', 'coordinates': [
+                       [[19.645, 43.385], [19.655, 43.385], [19.655, 43.395], [19.645, 43.395], [19.645, 43.385]]]}}
+            queries = []
+
+            def get(request, timeout):
+                if 'nominatim' in request.full_url:
+                    queries.append(parse_qs(urlparse(request.full_url).query))
+                    return io.BytesIO(json.dumps([hit]).encode())
+                return io.BytesIO(im.getvalue())
+
+            with patch('sys.argv', ['novy_mesto.py', 'Prijepolje', '--country', 'rs', '--max', '1', '--detailni']), \
+                 patch('urllib.request.urlopen', side_effect=get), patch('sys.stdout', new_callable=io.StringIO):
+                runpy.run_path(str(ROOT / 'novy_mesto.py'), run_name='__main__')
+            m = json.loads(Path('mesto.json').read_text(encoding='utf-8'))
+            self.assertEqual(queries[0]['countrycodes'], ['rs'])
+            self.assertEqual(queries[0]['q'], ['Prijepolje'])
+            self.assertEqual(m['country'], 'rs')
+            self.assertEqual(m['ctverce'], [[0, 0]])
+            self.assertEqual(m['rozliseni'], 'detailni')
+
+    def test_neplatna_zeme(self):
+        with tempfile.TemporaryDirectory() as td:
+            r = subprocess.run([sys.executable, str(ROOT / 'novy_mesto.py'), 'Prijepolje', '--country', 'Serbia'],
+                               cwd=td, env=ENV, capture_output=True, text=True, encoding='utf-8')
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn('--country', r.stderr)
+
+
 class BuildHtmlTest(unittest.TestCase):
     def postav(self, m):
         td = tempfile.TemporaryDirectory(); self.addCleanup(td.cleanup); d = Path(td.name)
@@ -58,6 +96,17 @@ class BuildHtmlTest(unittest.TestCase):
         self.assertNotIn('javascript:alert', page); self.assertIn(', Zlý', page)
         self.assertIn('<a href="https://example.cz/pasport" target="_blank" rel="noopener">https://example.cz/pasport</a>', page)
         self.assertIn('<a href="https://example.cz/tm" target="_blank" rel="noopener">Technická mapa</a>', page)
+
+    def test_zahranicni_zdroje(self):
+        r, page = self.postav({**VZOR, 'country': 'rs'})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertNotIn('geoportal.cuzk.cz', page)
+        self.assertNotIn('ČÚZK', page)
+        self.assertIn('jsou odhady', page)
+        self.assertIn('OpenStreetMap</a> (ODbL)', page)
+        r, page = self.postav(VZOR)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn('geoportal.cuzk.cz', page)
 
     def test_zdroj_mhd(self):
         mhd = {'gtfs': 'https://example.cz/gtfs.zip', 'zdroj': 'DPMX'}

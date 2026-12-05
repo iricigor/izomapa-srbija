@@ -6,6 +6,7 @@ python novy_mesto.py "Praha 6" --dotaz "Praha 6, Česko"
 python novy_mesto.py "Hradec Králové" --bbox 50.175,15.785,50.245,15.885 --stred 50.20539,15.83009 [--max 1]
                                                  # obdélník místo hranice obce, (0, 0) se středem --stred
 python novy_mesto.py "Chrastava" --detailni      # detailní rozlišení 0,1 m/px (jinak základní 0,2 m/px), viz README
+python novy_mesto.py "Prijepolje" --country rs --max 1   # zahraničí: základní data bez ČÚZK
 
 Vypíše počet čtverců a odhad velikosti webu pro základní i detailní rozlišení. Rozlišení jde změnit i později
 v mesto.json ("rozliseni": "zakladni" / "detailni"), pak je potřeba přerenderovat celou mapu (./postav.sh render).
@@ -24,7 +25,9 @@ NAZEV = args[0]
 import os
 if os.path.exists('mesto.json') and '--prepsat' not in args: sys.exit('mesto.json už existuje (ruční texty a MHD by se ztratily). Pro přepsání přidej --prepsat; starý soubor se uloží jako mesto.json.bak.')
 opt = lambda k, d=None: args[args.index(k) + 1] if k in args else d
-DOTAZ = opt('--dotaz', f'{NAZEV}, Česko')
+COUNTRY = opt('--country', 'cz').lower()
+if not re.fullmatch('[a-z]{2}', COUNTRY): sys.exit('--country musí být dvoupísmenný kód země (např. cz nebo rs)')
+DOTAZ = opt('--dotaz', f'{NAZEV}, Česko' if COUNTRY == 'cz' else NAZEV)
 MAX = int(opt('--max', 0))
 HALF = 1150.0
 UA = {'User-Agent': 'izomapa-novy-mesto/1.0'}   # za uživatele, ne za autora šablony (CLAUDE.md, Pravidla)
@@ -54,7 +57,7 @@ if BBOX:
     print(f'obdélník {bx1 - bx0:.0f} × {by1 - by0:.0f} m, čtverců', len(cells), cells)
 else:
     # 1) hranice obce
-    q = urllib.parse.urlencode({'q': DOTAZ, 'format': 'json', 'polygon_geojson': 1, 'limit': 8, 'countrycodes': 'cz'})
+    q = urllib.parse.urlencode({'q': DOTAZ, 'format': 'json', 'polygon_geojson': 1, 'limit': 8, 'countrycodes': COUNTRY})
     res = json.loads(get('https://nominatim.openstreetmap.org/search?' + q))
     res = [r for r in res if r.get('geojson', {}).get('type') in ('Polygon', 'MultiPolygon')]
     if not res: sys.exit(f'Hranici „{DOTAZ}“ jsem nenašel. Zkus --dotaz s přesnějším názvem obce.')
@@ -141,6 +144,7 @@ def rod(nazev):
 adj = f'Izometrick{rod(NAZEV)}'
 mesto = {
     'nazev': NAZEV,
+    'country': COUNTRY,
     'titulek': f'{adj} {NAZEV}',
     'h1': [adj, NAZEV],
     'podtitul': f'{NAZEV} z otevřených dat, ve stylu SimCity 2000.',
@@ -166,5 +170,6 @@ if os.path.exists('mesto.json'):
           'assets/zabaged.json, assets/hriste.json a výstupy dalších nástrojů v assets/ (strechy_orto.json, hrebeny.json, ruian_budovy.json…). '
           'Jiné město: smaž i data/ a data_*/ (jinak se do terénu a laserových výšek přimíchá předchozí město); '
           'ruční úpravy v assets/ a mista.json patří k předchozímu městu.')
-open('mesto.json', 'w', encoding='utf-8').write(txt + '\n')
+with open('mesto.json', 'w', encoding='utf-8') as f:
+    f.write(txt + '\n')
 print('zapsáno mesto.json – zkontroluj texty (rod, název) a případně doplň MHD')
