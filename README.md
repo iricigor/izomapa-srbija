@@ -65,7 +65,7 @@ Terrarium terrain. Building heights, roofs and vegetation are approximate, not
 surveyed. Detailed pixels do not improve the accuracy of the source data.
 Do not reuse Czech-derived assets from another map. Additional local datasets
 require separate integration and permission to use them.
-On Windows, rendering uses the full Chromium installed by Playwright, with
+On Windows, rendering and `nastroje/vykon.mjs` use the full Chromium installed by Playwright, with
 Direct3D 11, rather than the separate headless-shell binary.
 
 ## Základní, nebo detailní rozlišení
@@ -100,6 +100,9 @@ Když si nejste jistí, začněte základním. Přepnout jde kdykoli, jen se cel
 nestahují).
 
 ## K čemu se to hodí
+
+Volitelný doplněk [Žáby](doplnky/zaby/README.md) přidá ilustrační pixelová zvířata u rybníků a jezer
+nebo na ručně zadaných místech u mokřadů, bez nového renderu dlaždic.
 
 - hravá mapa obce na web města, infocentra, školy nebo spolku,
 - výstava, kronika, výuka zeměpisu a místní historie,

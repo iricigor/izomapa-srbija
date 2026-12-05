@@ -29,7 +29,7 @@ const server = http.createServer((req, res) => {   // statický server jen na 12
 await new Promise((r) => server.once('listening', r));
 const base = `http://127.0.0.1:${server.address().port}/`;
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.platform === 'win32' ? { channel: 'chromium' } : {});
 let st = 0;
 for (const [nazev, at] of mista) {
   const page = await browser.newPage({ viewport: { width: OW, height: OH } });
