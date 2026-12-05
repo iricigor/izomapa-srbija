@@ -36,6 +36,44 @@ class GeoTest(unittest.TestCase):
     def test_duplicitni_ctverec(self):
         self.chyba({**VZOR, 'ctverce': VZOR['ctverce'] + [[1, 0]]}, '(1, 0)')
 
+    def test_datovy_profil(self):
+        for m, expected in [(VZOR, 'cuzk'), ({**VZOR, 'datovy_profil': 'global'}, 'global')]:
+            with tempfile.TemporaryDirectory() as td:
+                r = spust(Path(td), m, ['-c', 'import geo; print(geo.DATA_PROFILE)'])
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.strip(), expected)
+        self.chyba({**VZOR, 'datovy_profil': 'typo'}, 'datovy_profil', 'typo')
+
+
+@unittest.skipUnless(shutil.which('sh'), 'Vyžaduje sh (na Windows Git Bash)')
+class BuildProfileTest(unittest.TestCase):
+    def test_build_steps(self):
+        for profile in ('cuzk', 'global'):
+            with self.subTest(profile=profile), tempfile.TemporaryDirectory() as td:
+                d = Path(td)
+                shutil.copy(ROOT / 'postav.sh', d)
+                activate = d / '.venv/Scripts/activate'
+                activate.parent.mkdir(parents=True)
+                activate.write_text('''python() {
+  if [ "$1" = "-c" ]; then printf '%s\\n' "$TEST_PROFILE";
+  else printf '%s\\n' "$*" >> calls.log; fi
+}
+node() { printf 'node %s\\n' "$*" >> calls.log; }
+''', encoding='utf-8')
+                for name in ('render_par.sh', 'vanoce.sh'):
+                    f = d / name
+                    f.write_text(f'#!/bin/sh\necho {name} >> calls.log\n', encoding='utf-8')
+                    f.chmod(0o755)
+                r = subprocess.run(['sh', 'postav.sh'], cwd=d, env={**ENV, 'TEST_PROFILE': profile},
+                                   capture_output=True, text=True, encoding='utf-8')
+                self.assertEqual(r.returncode, 0, r.stderr)
+                calls = (d / 'calls.log').read_text(encoding='utf-8').splitlines()
+                for step in ('fetch_data.py --vse', 'render_par.sh', 'overlay.py', 'build_html.py'):
+                    self.assertIn(step, calls)
+                for step in ('dmp_fetch.py', 'dmp_vysky.py', 'nastroje/les.py', 'nastroje/zabaged.py',
+                             'nastroje/pole.py', 'nastroje/pole_cesty.py'):
+                    self.assertEqual(step in calls, profile == 'cuzk', step)
+
 
 class BuildHtmlTest(unittest.TestCase):
     def postav(self, m):
@@ -67,6 +105,19 @@ class BuildHtmlTest(unittest.TestCase):
         r, page = self.postav({**VZOR, 'mhd': mhd})        # bez zdroj_url: dřív KeyError
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertIn('jízdní řády MHD © DPMX', page)
+
+    def test_datove_zdroje(self):
+        r, page = self.postav(VZOR)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn('les a&nbsp;pole z&nbsp;dat ČÚZK', page)
+        self.assertIn('https://geoportal.cuzk.cz/', page)
+        r, page = self.postav({**VZOR, 'datovy_profil': 'global'})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertNotIn('ČÚZK', page)
+        self.assertNotIn('https://geoportal.cuzk.cz/', page)
+        self.assertIn('Chybějící výšky, tvary a&nbsp;barvy střech jsou odhadované', page)
+        self.assertIn('https://registry.opendata.aws/terrain-tiles/', page)
+        self.assertIn('https://github.com/adamklatovsky/izomapa', page)
 
 
 if __name__ == '__main__': unittest.main()
