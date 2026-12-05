@@ -85,6 +85,7 @@ def postav_stranku(M, html_out='site/index.html', og_cesta='og.jpg', je_obec=Fal
     pohled = M.get('pohled')
     strom = M.get('vanocni_strom')
     if isinstance(strom, list) and strom and isinstance(strom[0], list): strom = strom[0]      # víc stromů: náhled podle prvního
+    cuzk = geo.DATA_PROFILE == 'cuzk'
     fill = {
         'TITULEK': E(M['titulek']), 'POPIS': E(M['popis']), 'MESTO': E(M['nazev']), 'H1_A': E(M['h1'][0]), 'H1_B': E(M['h1'][1]),
         'PODTITUL': E(M['podtitul']),
@@ -108,6 +109,9 @@ def postav_stranku(M, html_out='site/index.html', og_cesta='og.jpg', je_obec=Fal
         'DOPRAVA_ZDROJ': sources['traffic'] if M.get('doprava') else '',
         'RUIAN_ZDROJ': sources['ruian'] if os.path.exists('assets/ruian_budovy.json') else '',
         'VITR_ZDROJ': ', ' + sources['weather_wind' if M.get('pocasi') and M.get('vitr') else 'weather' if M.get('pocasi') else 'wind'] + ' © <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0)' if M.get('vitr') or M.get('pocasi') else '',
+        'DATA_POPIS': translations['html']['z_nbsp_otevrenych_dat_budovy_adresy_silnice_voda_a_nbsp_zelen_poc'] if cuzk else sources['global_description'],
+        'CUZK_ZDROJ': (translations['html']['odbl_a_nbsp_overture_maps_teren_terrarium_aws_open_data_vysky_bud'].replace('{{RUIAN_ZDROJ}}', sources['ruian'] if os.path.exists('assets/ruian_budovy.json') else '')
+                       + '<a href="https://geoportal.cuzk.cz/" target="_blank" rel="noopener">ČÚZK</a> (CC BY 4.0)') if cuzk else sources['global_sources'],
         # další zdroje dat města (mesto.json "dalsi_zdroje": [{"text": "…", "url": "…"}]), např. pasporty a technická mapa města
         # odkaz jen http(s) (javascript: apod. zůstane holým textem), bez "text" se ukáže adresa
         'DALSI_ZDROJE': ''.join(f', <a href="{E(z["url"])}" target="_blank" rel="noopener">{E(z.get("text") or z["url"])}</a>'
@@ -130,7 +134,7 @@ def postav_stranku(M, html_out='site/index.html', og_cesta='og.jpg', je_obec=Fal
     LD = script_json({'@context': 'https://schema.org', '@type': 'WebApplication', 'name': M['titulek'], 'description': M['popis'],
                      'inLanguage': lang, 'applicationCategory': 'TravelApplication', 'operatingSystem': 'Web',
                      'spatialCoverage': {'@type': 'Place', 'name': M['nazev']},
-                     'isBasedOn': ['https://www.openstreetmap.org/', 'https://overturemaps.org/', 'https://geoportal.cuzk.cz/']})
+                     'isBasedOn': ['https://www.openstreetmap.org/', 'https://overturemaps.org/'] + (['https://geoportal.cuzk.cz/'] if cuzk else ['https://registry.opendata.aws/terrain-tiles/'])})
     head = f'''<!doctype html>
 <html lang="{lang}">
 <head>

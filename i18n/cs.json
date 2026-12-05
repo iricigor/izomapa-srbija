@@ -231,6 +231,8 @@
     "adresa": "adresa"
   },
   "sources": {
+    "global_description": " z&nbsp;otevřených dat Overture Maps a terénu Terrarium. Chybějící výšky, tvary a&nbsp;barvy střech jsou odhadované. Zeleň a další ilustrační prvky nejsou měřené; mapa nepoužívá místní ortofoto ani měřený povrchový model.",
+    "global_sources": " (ODbL) a&nbsp;Overture Maps, terén <a href=\"https://registry.opendata.aws/terrain-tiles/\" target=\"_blank\" rel=\"noopener\">Terrarium (AWS Open Data)</a>",
     "traffic": ", intenzity dopravy © <a href=\"https://www.rsd.cz/silnice-a-dalnice/scitani-dopravy\" target=\"_blank\" rel=\"noopener\">ŘSD ČR</a> (Celostátní sčítání dopravy)",
     "ruian": ", typy budov z RÚIAN",
     "weather_wind": "počasí a vítr",

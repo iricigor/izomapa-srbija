@@ -7,12 +7,17 @@ set -e
 cd "$(dirname "$0")"
 if [ -f .venv/bin/activate ]; then . .venv/bin/activate; else . .venv/Scripts/activate; fi   # Windows: Scripts
 export PYTHONUTF8=1   # Windows: soubory a výpisy v UTF-8 (jinak padá na češtině)
+PROFIL=$(python -c "import geo; print(geo.DATA_PROFILE)")
 
 if [ "$1" != render ]; then
   python fetch_data.py --vse                                  # Overture (OSM) + terén, místa, části obce
+  if [ "$PROFIL" = cuzk ]; then
   [ -f assets/dmp_vysky.json ] || { python dmp_fetch.py && python dmp_vysky.py; }          # výšky budov ČÚZK: povrch DMP OK minus terén DMR 5G
   [ -f build/les_maska.png ] || python nastroje/les.py                                     # les podle ortofota
   [ -f assets/zabaged.json ] || { python nastroje/zabaged.py && python nastroje/pole.py && python nastroje/pole_cesty.py; } # pole a louky, pole podle cest a ortofota
+  else
+    echo "Globální data: bez ČÚZK, ortofota a ZABAGED; chybějící výšky a střechy jsou odhadované."
+  fi
   [ -f assets/hriste.json ] || python nastroje/hriste.py || true                          # dětská a workoutová hřiště z OSM
 fi
 if [ "$1" != render ]; then rm -rf site/tiles site/tiles.json; fi   # celá stavba kreslí vše znovu; ./postav.sh render kreslí jen změněné čtverce

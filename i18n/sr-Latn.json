@@ -231,6 +231,8 @@
     "adresa": "adresa"
   },
   "sources": {
+    "global_description": " iz&nbsp;otvorenih podataka Overture Maps i modela terena Terrarium. Nedostajuće visine, oblici i boje krovova su procenjeni. Zelenilo i drugi ilustrativni elementi nisu izmereni; mapa ne koristi lokalni ortofoto ni izmereni model površine.",
+    "global_sources": " (ODbL) i&nbsp;Overture Maps, teren <a href=\"https://registry.opendata.aws/terrain-tiles/\" target=\"_blank\" rel=\"noopener\">Terrarium (AWS Open Data)</a>",
     "traffic": ", intenzitet saobraćaja © <a href=\"https://www.rsd.cz/silnice-a-dalnice/scitani-dopravy\" target=\"_blank\" rel=\"noopener\">ŘSD ČR</a> (Nacionalno brojanje saobraćaja)",
     "ruian": ", tipovi zgrada iz RÚIAN",
     "weather_wind": "vremenske prilike i vetar",

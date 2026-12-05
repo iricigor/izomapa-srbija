@@ -231,6 +231,8 @@
     "adresa": "address"
   },
   "sources": {
+    "global_description": " from&nbsp;open Overture Maps data and Terrarium terrain. Missing heights, roof shapes and colours are estimated. Vegetation and other illustrative features are not measured; the map uses no local orthophotos or measured surface model.",
+    "global_sources": " (ODbL) and&nbsp;Overture Maps, terrain <a href=\"https://registry.opendata.aws/terrain-tiles/\" target=\"_blank\" rel=\"noopener\">Terrarium (AWS Open Data)</a>",
     "traffic": ", traffic volumes © <a href=\"https://www.rsd.cz/silnice-a-dalnice/scitani-dopravy\" target=\"_blank\" rel=\"noopener\">ŘSD ČR</a> (National Traffic Census)",
     "ruian": ", building types from RÚIAN",
     "weather_wind": "weather and wind",
