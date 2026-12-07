@@ -1,4 +1,33 @@
   // ---------- karta ----------
+  let mapProvider = LANG === 'sr-Latn' ? 'google' : 'mapy';
+  let cardMapLocation = null;
+  const mapStorageError = (error) => { console.warn('External map preference storage unavailable:', error); $('mapProviderStatus').hidden = false; };
+  try {
+    const saved = localStorage.getItem('izo-map-provider');
+    if (saved === 'mapy' || saved === 'google') mapProvider = saved;
+  } catch (error) { mapStorageError(error); }
+  $('mapProvider').value = mapProvider;
+  $('mapProvider').addEventListener('change', () => {
+    mapProvider = $('mapProvider').value;
+    updateMapLinks();
+    try { localStorage.setItem('izo-map-provider', mapProvider); $('mapProviderStatus').hidden = true; }
+    catch (error) { mapStorageError(error); }
+  });
+  function updateMapLinks() {
+    if (!cardMapLocation) return;
+    const lat = cardMapLocation.lat.toFixed(6), lon = cardMapLocation.lon.toFixed(6);
+    const google = mapProvider === 'google';
+    for (const a of $('cardLinks').querySelectorAll('[data-map-view]')) {
+      const satellite = a.dataset.mapView === 'satellite';
+      a.href = google
+        ? satellite ? `https://www.google.com/maps/@?api=1&map_action=map&center=${lat}%2C${lon}&zoom=19&basemap=satellite`
+          : `https://www.google.com/maps/search/?api=1&query=${lat}%2C${lon}`
+        : satellite ? `https://mapy.cz/letecka?x=${lon}&y=${lat}&z=19`
+          : `https://mapy.cz/zakladni?x=${lon}&y=${lat}&z=19&source=coor&id=${lon}%2C${lat}`;
+      a.textContent = satellite ? google ? translateUI('satelitni_snimek') : translateUI('letecky_snimek')
+        : translateUI('ukazat_ve_skutecnosti', { provider: google ? 'Google Maps' : 'Mapy.cz' });
+    }
+  }
   function showCard({ title, text, rows, lon, lat, k, link, linkText, target, anon, odkazy }) {
     $('cardTitle').textContent = title; if (!anon) st('b', title);   // anon: budova bez jména, vybrané místo
     if (k && !(LAYERS.find((l) => l.key === k) || {}).status?.startsWith('hotovo')) { const t = document.createElement('span'); t.className = 'wip-tag'; t.textContent = translateUI('rozpracovano'); $('cardTitle').append(' ', t); }
@@ -13,14 +42,14 @@
       btn.textContent = linkText || translateUI('prejit_na_mapu_value0_2', {value0: title});
       links.append(btn);
     }
-    const geo = Number.isFinite(lon) && Number.isFinite(lat);   // soused nebo místo bez souřadnic: bez odkazů na Mapy.cz a bez hlášení
+    const geo = Number.isFinite(lon) && Number.isFinite(lat);   // místo bez souřadnic: bez externí mapy a bez hlášení
+    cardMapLocation = geo ? { lon, lat } : null;
     if (geo) {
-      const a = document.createElement('a'); a.target = '_blank'; a.rel = 'noopener';
-      a.href = `https://mapy.cz/zakladni?x=${lon.toFixed(6)}&y=${lat.toFixed(6)}&z=19&source=coor&id=${lon.toFixed(6)}%2C${lat.toFixed(6)}`;
-      a.textContent = translateUI('ukazat_ve_skutecnosti_mapy_cz');
-      const s = document.createElement('a'); s.target = '_blank'; s.rel = 'noopener';
-      s.href = `https://mapy.cz/letecka?x=${lon.toFixed(6)}&y=${lat.toFixed(6)}&z=19`; s.textContent = translateUI('letecky_snimek');
-      links.append(a, s);
+      for (const view of ['map', 'satellite']) {
+        const a = document.createElement('a'); a.target = '_blank'; a.rel = 'noopener'; a.dataset.mapView = view;
+        links.append(a);
+      }
+      updateMapLinks();
     }
     for (const o of odkazy || []) { const a = document.createElement('a'); a.href = o.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = o.text; links.append(a); }
     $('card').style.transform = '';
