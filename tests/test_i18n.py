@@ -82,6 +82,9 @@ class TranslationTest(unittest.TestCase):
             self.assertIn(f'>{label}</label>', template)
             self.assertIn(f'data-s="winter">{dictionary(lang)["html"]["zima"]}</button>', template)
             self.assertIn(f'<summary>{dictionary(lang)["html"]["o_nbsp_projektu"]}</summary>', template)
+            self.assertIn(f'<label class="label" for="mapProvider">{dictionary(lang)["html"]["externi_mapy"]}</label>', template)
+            self.assertIn('<option value="mapy">Mapy.cz</option>', template)
+            self.assertIn('<option value="google">Google Maps</option>', template)
             self.assertNotIn('{{i18n:', template)
             # A city name resembling source placeholders is inserted only after localization.
             self.assertIn('{{MESTO}}', template)

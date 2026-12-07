@@ -79,6 +79,15 @@
     </div>
   </div>
 
+  <div class="map-provider">
+    <label class="label" for="mapProvider">{{i18n:externi_mapy}}</label>
+    <select id="mapProvider">
+      <option value="mapy">Mapy.cz</option>
+      <option value="google">Google Maps</option>
+    </select>
+    <p id="mapProviderStatus" role="status" hidden>{{i18n:volbu_map_nelze_ulozit}}</p>
+  </div>
+
   <details id="placesBox">
     <summary>{{i18n:mista_a_nbsp_pribehy}}</summary>
     <ul class="places" id="places"></ul>

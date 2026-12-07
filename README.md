@@ -26,6 +26,13 @@ $env:PYTHONUTF8 = '1'
 Hlášení používají stávající chybové kódy serveru; překládá je klient podle jazyka sestavené stránky, takže server
 kvůli jazyku není potřeba znovu nasazovat. Neznámá chyba dostane obecnou zprávu ve vybraném jazyce.
 
+V **Menu → Externí mapy** si návštěvník vybere **Mapy.cz** nebo **Google Maps** pro oba odkazy v kartě místa
+(běžná mapa a letecký/satelitní pohled). Pro `sr-Latn` je výchozí Google Maps, pro ostatní jazyky Mapy.cz;
+jde o pravidlo podle jazyka rozhraní, nikoli země. Volba se pamatuje v prohlížeči pro daný web a mění i odkazy
+v otevřené kartě. Při nedostupném úložišti platí jen do obnovení stránky. Izometrický podklad se nemění.
+Google Maps používá přesné souřadnice místa včetně míst v Srbsku; nepotřebuje API klíč. Stačí obnovit HTML
+výše uvedeným příkazem, nový render není potřeba.
+
 Slovníky jsou v `i18n/cs.json`, `i18n/sr-Latn.json`, `i18n/en.json` a `i18n/de.json`, načítá je `i18n.py`.
 Angličtina používá britskou lokalizaci (`en_GB`), němčina německou (`de_DE`). Šablona používá explicitní
 `{{i18n:klíč}}`, JavaScript `translateUI('klíč', {parametr: hodnota})`; klient dostane jen vybraný slovník.

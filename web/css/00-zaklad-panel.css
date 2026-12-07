@@ -91,6 +91,9 @@ input[type="range"] { width: 100%; accent-color: var(--lamp); }
 .layers { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
 .layers label { display: flex; gap: 8px; align-items: center; font-size: .88rem; cursor: pointer; min-height: 24px; }
 .layers input { accent-color: var(--grass); width: 16px; height: 16px; }
+.map-provider { display: grid; }
+.map-provider select { width: 100%; padding: 8px; border: 2px solid var(--edge); background: var(--panel-2); color: var(--ink); font: inherit; font-size: 1rem; }
+.map-provider p { margin: 6px 0 0; color: var(--muted); font-size: .8rem; }
 details summary { cursor: pointer; font-family: var(--display); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--grass); }
 .places { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 1px; }
 .places button { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; padding: 6px 8px; font-size: .9rem; }

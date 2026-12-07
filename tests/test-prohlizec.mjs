@@ -28,6 +28,43 @@ const typeSrc=js.match(/const BUILDING_TYPES = I18N.building;[\s\S]*?const build
 const cardSrc=js.match(/function showBuilding\(b\) \{[\s\S]*?\n  \}/)?.[0];assert.ok(cardSrc);
 const translateSrc=js.match(/const translateUI = [^\n]+;/)?.[0];assert.ok(translateSrc);
 const reportSrc=js.match(/const reportError = [^\n]+;/)?.[0];assert.ok(reportSrc);
+const mapCardSrc=fs.readFileSync('web/js/40-karta.js','utf8').split('  // hlášení nepřesností:')[0];
+function mapCards(lang,translateUI,storage){
+  const elements=new Map(),warnings=[];
+  const element=()=>({
+    children:[],dataset:{},style:{},hidden:true,value:'',events:{},
+    append(...items){this.children.push(...items);},
+    replaceChildren(...items){this.children=items;},
+    addEventListener(name,fn){this.events[name]=fn;},
+    querySelectorAll(){return this.children.filter(a=>a.dataset?.mapView);},
+  });
+  const $=id=>{if(!elements.has(id))elements.set(id,element());return elements.get(id);};
+  let reports=0;
+  const show=Function('LANG','translateUI','localStorage','$','document','console','HLASENI','LAYERS','st','setReport',
+    'let repTarget=null;\n'+mapCardSrc+'return showCard;')(
+    lang,translateUI,storage,$,{createElement:element},{warn:(...args)=>warnings.push(args)},false,[],()=>{},()=>reports++);
+  const select=provider=>{$('mapProvider').value=provider;$('mapProvider').events.change();};
+  return {show,select,$,warnings,reports:()=>reports};
+}
+function checkMapLinks(ui,provider,translateUI,lat=43.3901234,lon=19.6509876){
+  const links=ui.$('cardLinks').querySelectorAll();
+  assert.equal(links.length,2);
+  const [map,satellite]=links;
+  for(const a of links){assert.equal(a.target,'_blank');assert.equal(a.rel,'noopener');}
+  assert.equal(map.textContent,translateUI('ukazat_ve_skutecnosti',{provider:provider==='google'?'Google Maps':'Mapy.cz'}));
+  assert.equal(satellite.textContent,provider==='google'?translateUI('satelitni_snimek'):translateUI('letecky_snimek'));
+  if(provider==='google'){
+    const m=new URL(map.href),s=new URL(satellite.href);
+    assert.equal(m.origin,'https://www.google.com');assert.equal(m.pathname,'/maps/search/');
+    assert.equal(m.searchParams.get('api'),'1');assert.equal(m.searchParams.get('query'),`${lat.toFixed(6)},${lon.toFixed(6)}`);
+    assert.equal(s.origin,m.origin);assert.equal(s.searchParams.get('api'),'1');
+    assert.equal(s.searchParams.get('map_action'),'map');assert.equal(s.searchParams.get('basemap'),'satellite');
+    assert.equal(s.searchParams.get('center'),m.searchParams.get('query'));assert.equal(s.searchParams.get('zoom'),'19');
+  }else{
+    assert.equal(map.href,`https://mapy.cz/zakladni?x=${lon.toFixed(6)}&y=${lat.toFixed(6)}&z=19&source=coor&id=${lon.toFixed(6)}%2C${lat.toFixed(6)}`);
+    assert.equal(satellite.href,`https://mapy.cz/letecka?x=${lon.toFixed(6)}&y=${lat.toFixed(6)}&z=19`);
+  }
+}
 const statSrc=fs.readFileSync('web/js/58-statistika.js','utf8').split('  // správce:')[0].replaceAll('{{STATISTIKA}}','true');
 const pickSrc=js.match(/function pick\(r\) \{[\s\S]*?renderResults\(\); \}/)?.[0];assert.ok(pickSrc);
 const inputSrc=js.match(/\$\('q'\).addEventListener\('input', \(e\) => \{[\s\S]*?\n  \}\);/)?.[0];assert.ok(inputSrc);
@@ -46,6 +83,45 @@ const stats=(I18N,translateUI,iso)=>{
 for(const lang of ['cs','sr-Latn','en','de']){
   const I18N=JSON.parse(fs.readFileSync(`i18n/${lang}.json`,'utf8'));
   const translateUI=Function('I18N',translateSrc+' return translateUI;')(I18N);
+  const defaultProvider=lang==='sr-Latn'?'google':'mapy';
+  const point={title:'Čaršija',rows:[],anon:true,lat:43.3901234,lon:19.6509876};
+  for(const saved of [null,'invalid','__proto__','google','mapy']){
+    const data=new Map(saved===null?[]:[['izo-map-provider',saved]]);
+    const storage={getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)};
+    const ui=mapCards(lang,translateUI,storage);
+    const initial=['google','mapy'].includes(saved)?saved:defaultProvider;
+    assert.equal(ui.$('mapProvider').value,initial);
+    ui.show({...point,odkazy:[{text:'Source',url:'https://example.org/source'}]});
+    checkMapLinks(ui,initial,translateUI);
+    const oldLinks=[...ui.$('cardLinks').children],reportCount=ui.reports();
+    ui.$('repNote').value='Keep my draft';ui.$('report').open=true;
+    const next=initial==='google'?'mapy':'google';ui.select(next);
+    checkMapLinks(ui,next,translateUI);
+    assert.deepEqual(ui.$('cardLinks').children,oldLinks,'update links in place, preserving unrelated links');
+    assert.equal(oldLinks.at(-1).href,'https://example.org/source');
+    assert.equal(ui.$('repNote').value,'Keep my draft');assert.equal(ui.$('report').open,true);
+    assert.equal(ui.reports(),reportCount,'provider change must not reset report target or form');
+    const reloaded=mapCards(lang,translateUI,storage);
+    assert.equal(reloaded.$('mapProvider').value,next,'saved selection overrides language on reload');
+    reloaded.show(point);checkMapLinks(reloaded,next,translateUI);
+    ui.show({title:'No coordinates',rows:[],anon:true,link:'https://example.org/map',lat:NaN,lon:19});
+    ui.select(initial);
+    assert.equal(ui.$('cardLinks').querySelectorAll().length,0);
+    assert.equal(ui.$('cardLinks').children.length,1);
+    assert.equal(ui.$('cardLinks').children[0].href,'https://example.org/map');
+    ui.show({...point,lat:-33.1234567,lon:-70.7654321});checkMapLinks(ui,initial,translateUI,-33.1234567,-70.7654321);
+  }
+  for(const failRead of [true,false]){
+    const ui=mapCards(lang,translateUI,{
+      getItem:()=>{if(failRead)throw new Error('Storage blocked');return null;},
+      setItem:()=>{throw new Error('Storage full');},
+    });
+    ui.show(point);checkMapLinks(ui,defaultProvider,translateUI);
+    assert.equal(ui.$('mapProviderStatus').hidden,!failRead);
+    const next=defaultProvider==='google'?'mapy':'google';ui.select(next);
+    checkMapLinks(ui,next,translateUI);
+    assert.equal(ui.$('mapProviderStatus').hidden,false);assert.equal(ui.warnings.length,failRead?2:1);
+  }
   for(const [iso,hour] of [['2026-12-05T23:00:00Z','0'],['2026-12-05T00:00:00Z','1'],['2026-12-05T13:00:00Z','14'],['2026-07-05T22:00:00Z','0']]){
     const {STAT}=stats(I18N,translateUI,iso);
     assert.deepEqual(STAT.d.h,{[hour]:1},lang+' canonical Prague hour');
