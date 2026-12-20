@@ -288,9 +288,10 @@ Pčinjského potvrdil uživatel (`locations.json`). Městské linky a příměst
 konečné uvnitř mapy zůstávají vyřazené: referenční bod sídla uvnitř mapy není
 zastávka, autobus smí začínat, končit a stát jen na ověřené zastávce. Vesnice
 hledá Nominatim latinkou i cyrilicí; ze stejnojmenných obcí bere tu nejbližší
-Vranji, jen když je zřetelně blíž než ostatní. V OSM chybí Pautina a Gornji
-Vrtogoš (je jen Vrtogoš); „Trebešinje“ je nejednoznačné (Gornje/Donje).
-Gornja Čaršija a Železnička stanica potřebují ověřené zastávky. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
+Vranji, jen když je zřetelně blíž než ostatní. Uživatel potvrdil zastávky
+Gornja Čaršija, Železnička stanica, Sobina, Bunuševac a Yumco, polohu Gornjeg
+Vrtogoše, Donje Trebešinje a výklad „Pautina“ jako Palestina (ulice Dušana
+Đorđevića). Chybí Balinovac. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
 průniku budov neberou jako překážka. Toto není kompletní MHD Vranje.
 
 Hlavní AS je doložena [oblastí OSM](https://www.openstreetmap.org/way/1377771726).
