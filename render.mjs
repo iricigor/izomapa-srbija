@@ -40,7 +40,8 @@ const port = server.address().port;
 
 // Mac: Metal, Windows: Direct3D 11, Linux: HW GPU přes EGL (pokud je v /dev/dri a WebGL není jen SW rasterizer), jinak SwiftShader
 const SWIFTSHADER = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
-const launch = (args) => spustProhlizec({ ...(linuxExe ? { executablePath: linuxExe } : {}), args });
+const executablePath = process.env.IZO_CHROMIUM || linuxExe;
+const launch = (args) => spustProhlizec({ ...(executablePath ? { executablePath } : {}), args });
 let browser, page;
 if (process.platform === 'linux') {
   let hasDri = false;

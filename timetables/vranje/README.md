@@ -271,3 +271,91 @@ soubory. Celá sada `sh tests/run.sh` není zelená: Python spustil 201 testů
 `tests\test-mhd-pulnoc.mjs` a `tests\test-plugins.mjs`. Obě stejné chyby byly
 zopakované i nad archivem nezměněného HEAD uvnitř tohoto worktree. Tato změna
 jejich testy ani sdílený runtime neupravuje.
+
+## Další fáze: jízdní řád v mapě
+
+Navazující práci sleduje [issue #13](https://github.com/iricigor/izomapa-srbija/issues/13).
+Extrakce je dokončená. První částečná integrace je v samostatném doplňku
+`jizdni_rady` nad `transport.json`, nikoli v GTFS nebo ve změně `mhd.py`.
+Původní `timetable.json` zůstává beze změny; nevkládáme do něj odhady příjezdů.
+
+Aktuální transportní snapshot má **567 použitelných záznamů** na **30 směrových
+geometriích**. Dalších **47 z 614 odjezdů** má výslovný důvod vyřazení.
+Původních 80 pozdržených časových výskytů se neaktivuje.
+
+Polohy zastávky v Beogradské ulici, Kosovské Kamenice a Svatého Prohora
+Pčinjského potvrdil uživatel (`locations.json`). Městské linky a příměstské
+konečné uvnitř mapy zůstávají vyřazené: referenční bod sídla uvnitř mapy není
+zastávka, autobus smí začínat, končit a stát jen na ověřené zastávce. Vesnice
+hledá Nominatim latinkou i cyrilicí; ze stejnojmenných obcí bere tu nejbližší
+Vranji, jen když je zřetelně blíž než ostatní. Uživatel potvrdil zastávky
+Gornja Čaršija, Železnička stanica, Sobina, Bunuševac, Yumco a Balinovac, polohu Gornjeg
+Vrtogoše, Donje Trebešinje a výklad „Pautina“ jako Palestina (ulice Dušana
+Đorđevića) a zastávku Balinovac. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
+průniku budov neberou jako překážka. Toto není kompletní MHD Vranje.
+
+Hlavní AS je doložena [oblastí OSM](https://www.openstreetmap.org/way/1377771726).
+Referenční body ostatních sídel jsou z Nominatim/OSM, **ne ověřená nástupiště**.
+Automatické odhady příchozích autobusů byly uživatelem výslovně povolené;
+výpočet a omezení popisuje `doplnky/jizdni_rady/README.md`. Geometrie OSRM pro
+auta není oficiální autobusová trasa. Zdrojové URL, souřadnice, přichycení,
+otisky routovacích odpovědí a parametry odhadu jsou v `transport.json`.
+
+### Regenerace transportu
+
+```powershell
+$env:PYTHONUTF8 = '1'
+.\.venv\Scripts\python.exe nastroje\vranje_transport.py --download
+.\.venv\Scripts\python.exe nastroje\vranje_transport.py
+```
+
+První příkaz povoluje síť (OSM, Nominatim a OSRM), nejvýš jeden nový dotaz za
+1,1 sekundy. Odpovědi jsou v ignorovaném `build/vranje-transport/cache`; druhý
+příkaz vyžaduje tuto mezipaměť a nic nestahuje. Potřebuje také konfiguraci města
+a `data_all/building.parquet` a `segment.parquet` pro kontrolu tras.
+Změna externích zdrojů může změnit odhady; zveřejněný snapshot lze pro build
+doplňku použít offline bez opětovného geokódování/routování.
+
+`--locations <soubor>` přijímá výslovně doložené polohy podle existujících ID
+míst s poli `lat`, `lon`, `kind` (`bus_station` nebo `settlement_reference`),
+`source` a `note`. Tak lze doplnit neověřená nástupní místa a pojmenované body,
+nikoli obejít nevyřešené kandidáty PDF. Při chybě nebo nulovém výsledku se
+poslední dobrý transportní snapshot nepřepíše.
+
+Zbývá dokončit:
+
+- Nejasné položky řešit doloženými rozhodnutími popsanými výše. Nevyřešené
+  kandidáty ponechat mimo použitelné odjezdy; překryvy nejsou automaticky
+  samostatné fyzické autobusy.
+- Ověřit polohu hlavní AS a stanice v Beogradska Street jako dvou odlišných
+  nástupních míst, zachovat pojmenované počátky a geografické výjimky.
+- Předpočítat směrové trasy po silnicích, respektovat jednosměrky a oříznout
+  je na hranici mapy. Sdílet společné úseky, nikoli bez ověření obracet trasu.
+- Zvolit napojení na existující dopravní pipeline (místní GTFS, nebo adaptér
+  normalizovaných dat). Specifická pravidla Vranje nepatří do sdíleného runtime.
+- Meziměstský odchozí autobus se objeví na hlavní stanici 15 minut před
+  odjezdem, odjede podle jízdního řádu a zmizí na hranici mapy.
+- Příchozí autobus přijede na stanici v ověřený nebo výslovně odhadovaný čas,
+  zůstane 15 minut a zmizí. Čas v opačném sloupci PDF je odjezd z druhého města,
+  **nikoli příjezd do Vranje**; bez doložené jízdní doby jej nelze tak použít.
+- Zachovat pracovní dny, soboty, neděle a varianty tras. Před animací městských,
+  příměstských a návazných spojů potvrdit jejich provozní pravidla; časy
+  průjezdu AS u průběžných tras nedomýšlet.
+
+Provoz musí být označený jako plánovaný/odhadovaný, ne jako živé sledování.
+Před zveřejněním je nutná kontrola aktuálnosti a podmínek užití jízdního řádu,
+ověření hranic časových intervalů a půlnoci a vizuální kontrola tras v mapě.
+
+### Obnova existující mapy před integrací
+
+Místní záloha Vranje obsahuje konfiguraci města, data Overture, schválené modely
+a soukromá metadata modelů, ale ne dlaždice ani závislosti. Její návod upozorňuje
+na tehdy nepushnutou místní revizi kódu. Samotná obnova městských souborů proto
+nezaručuje přesně stejný výsledek.
+
+Před stavbou ověřit dostupnost potřebného kódu globálního datového profilu
+(PR #3) a kompatibilitu zálohy. Potřebné ignorované vstupy obnovovat pouze do
+izolovaného worktree, zachovat existující soubory i schválení a před spuštěním
+prohlédnout vlastní programové soubory. Soukromé podklady a obsah zálohy
+necommitovat. Městská data a schválené modely byly v pracovním worktree obnovené beze změny
+uživatelských schválení. Soukromé soubory zůstávají ignorované.

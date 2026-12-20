@@ -35,6 +35,16 @@
     toImg: (x, y, h = 0) => toImg(x, y, h),
     imgToWorld: (ix, iy) => imgToWorld(ix, iy),
     gz: (x, y) => gz(x, y),
+    drawBus(position, view) {
+      const { x, y, dx, dy } = position;
+      const z = deckZ(x, y, dx, dy) ?? gz(x, y);
+      drawVehicle({ x, y, dx, dy, z }, 12, 2.5, '#e9e6dc',
+                  view.sx, view.ox, view.oy, view.night, true);
+      // World plugins run after the main vehicle-light pass.
+      flushLights(view.night, view.sx);
+      const length = Math.hypot(dx, dy) || 1;
+      return toImg(x + dy / length * 1.6, y - dx / length * 1.6, z);
+    },
     occluded(x, y, z, r = 0, h = 0) {                                    // bod (nebo kvádr ±r m kolem x, y, výška z až z + h) celý za budovou, mostovkou nebo stromem
       const S = r ? [-r, 0, r] : [0], H = h ? [0, h / 2, h] : [0];
       for (const dx of S) for (const dy of S) for (const dz of H) if (!svetloSkryte(x + dx, y + dy, z + dz)) return false;

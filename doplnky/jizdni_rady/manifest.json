@@ -1,0 +1,8 @@
+{
+  "id": "jizdni_rady",
+  "name": "Planirani autobusi",
+  "version": "1.0.0",
+  "description": "Planned/estimated buses from an offline normalized timetable, not live positions.",
+  "hook": "overlay_hook.py",
+  "scripts": ["schedule.js", "jizdni_rady.js"]
+}
