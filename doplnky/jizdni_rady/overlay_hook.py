@@ -86,6 +86,9 @@ def build_overlay(ctx):
         name = f'{i}_{j}_{sha}.json'
         (dest / name).write_text(text, encoding='utf-8')
         chunks[f'{i}_{j}'] = name
+    for old in dest.glob('*.json'):
+        if old.name not in chunks.values():
+            old.unlink()
     return {'chunks': chunks, 'half': geo.HALF, 'timezone': data['timezone'],
             'status': data['status'], 'effective_date': data['effective_date'],
             'estimate': data['estimate'], 'source': timetable['sources'][0]['url'],

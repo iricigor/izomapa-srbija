@@ -279,12 +279,17 @@ Extrakce je dokončená. První částečná integrace je v samostatném doplňk
 `jizdni_rady` nad `transport.json`, nikoli v GTFS nebo ve změně `mhd.py`.
 Původní `timetable.json` zůstává beze změny; nevkládáme do něj odhady příjezdů.
 
-Aktuální transportní snapshot má **87 použitelných záznamů ze 8 tras jízdního
-řádu**, sdílejících **3 směrové geometrie**. Dalších **527 z 614 odjezdů** má
-výslovný důvod vyřazení. Původních 80 pozdržených časových výskytů se neaktivuje.
-Městské/příměstské nástupní body včetně Beogradska Street nejsou ověřené;
-příslušné spoje zůstávají vyřazené. Některé meziměstské směry také neprošly
-kontrolou budov nebo přichycení k silnici. Toto není kompletní MHD Vranje.
+Aktuální transportní snapshot má **319 použitelných záznamů** na **21 směrových
+geometriích**. Dalších **295 z 614 odjezdů** má výslovný důvod vyřazení.
+Původních 80 pozdržených časových výskytů se neaktivuje.
+
+Polohy zastávky v Beogradské ulici, Kosovské Kamenice a Svatého Prohora
+Pčinjského potvrdil uživatel (`locations.json`). Městské linky a příměstské
+konečné uvnitř mapy zůstávají vyřazené: referenční bod sídla uvnitř mapy není
+zastávka, autobus smí začínat, končit a stát jen na ověřené zastávce. Chybí
+polohy např. Pautiny, Vranjské Banje, Bresnice, Trebešinje, Buštranje a Gornjeg
+Vrtogoše. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
+průniku budov neberou jako překážka. Toto není kompletní MHD Vranje.
 
 Hlavní AS je doložena [oblastí OSM](https://www.openstreetmap.org/way/1377771726).
 Referenční body ostatních sídel jsou z Nominatim/OSM, **ne ověřená nástupiště**.

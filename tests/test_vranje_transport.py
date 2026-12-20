@@ -61,6 +61,15 @@ class TransportTest(unittest.TestCase):
         self.record['geographic_condition'] = 'Po potrebi'
         self.assertFalse(self.compile()['trips'])
 
+    def test_in_map_settlement_reference_is_not_a_stop(self):
+        self.places['other'] = {'lat': 0, 'lon': 5, 'kind': 'settlement_reference'}
+        data = self.compile()
+        self.assertFalse(data['trips'])
+        self.assertIn('not a verified stop', data['excluded'][0]['reason'])
+        self.places['other']['kind'] = 'bus_station'
+        trip = self.compile()['trips'][0]
+        self.assertEqual(trip['end'] - trip['exit'], 900)
+
     def test_building_crossing_is_accounted_even_on_first_route(self):
         data = self.compile(buildings=shapely.box(3, -2, 6, 2))
         self.assertFalse(data['trips'])

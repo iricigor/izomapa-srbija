@@ -1,0 +1,23 @@
+{
+  "station-vranje-beogradska": {
+    "lat": 42.55174967198978,
+    "lon": 21.897321289348987,
+    "kind": "bus_station",
+    "source": "User-confirmed boarding point (2026-12-20)",
+    "note": "Bus stop in Beogradska Street, confirmed by the map owner"
+  },
+  "place-5ef5bbd44b122c05": {
+    "lat": 42.57722844082643,
+    "lon": 21.580468778711612,
+    "kind": "settlement_reference",
+    "source": "User-confirmed location (2026-12-20)",
+    "note": "Kosovska Kamenica reference point outside the map, confirmed by the map owner"
+  },
+  "place-b731274f1983f563": {
+    "lat": 42.32971417454516,
+    "lon": 21.894779800893996,
+    "kind": "settlement_reference",
+    "source": "User-confirmed location (2026-12-20)",
+    "note": "Sveti Prohor Pčinjski reference point outside the map, confirmed by the map owner"
+  }
+}

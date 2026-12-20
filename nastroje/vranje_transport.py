@@ -173,9 +173,19 @@ def compile_transport(timetable, places, get_route, area, to_xy, road_kmh=50, ma
                         points, a, b, full_length = clipped
                         if full_length <= 0 or b - a < 1:
                             raise ValueError('Neplatná délka trasy')
+                        unverified = [i for i in (ids[0], ids[-1]) if places[i]['kind'] != 'bus_station'
+                                      and area.covers(shapely.Point(to_xy(places[i]['lat'], places[i]['lon'])))]
+                        if unverified:
+                            reason = 'In-map endpoint is a settlement reference, not a verified stop: ' + ', '.join(unverified)
+                            cache[key] = (reason, None)
+                            excluded.append({'id': record['id'], 'route_id': route['id'], 'reason': reason})
+                            continue
                         visible = shapely.LineString(points)
-                        if buildings is not None and visible.intersection(buildings).length > 1:
-                            reason = 'Route crosses a building footprint in map data'
+                        crossing = visible.intersection(buildings) if buildings is not None else None
+                        if crossing is not None and crossing.length > 1:
+                            parts = sorted(getattr(crossing, 'geoms', [crossing]), key=lambda g: -g.length)
+                            where = '; '.join(f'{p.centroid.x:.0f},{p.centroid.y:.0f} ({p.length:.0f} m)' for p in parts[:3])
+                            reason = f'Route crosses a building footprint in map data: {crossing.length:.0f} m at map x,y {where}'
                             cache[key] = (reason, None)
                             excluded.append({'id': record['id'], 'route_id': route['id'], 'reason': reason})
                             continue
@@ -238,13 +248,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--download', action='store_true')
     parser.add_argument('--output', type=Path, default=ROOT / 'timetables/vranje/transport.json')
-    parser.add_argument('--locations', type=Path, help='Doložená místa {place_id: {lat, lon, kind, source, note}}')
+    parser.add_argument('--locations', type=Path, default=ROOT / 'timetables/vranje/locations.json',
+                        help='Doložená místa {place_id: {lat, lon, kind, source, note}}')
     args = parser.parse_args()
     import geo
     timetable = json.loads((ROOT / 'timetables/vranje/timetable.json').read_text(encoding='utf-8'))
     source = Sources(ROOT / 'build/vranje-transport/cache', args.download)
     places = {STATION: main_station(source)}
-    if args.locations:
+    if args.locations.is_file():
         supplied = json.loads(args.locations.read_text(encoding='utf-8'))
         known = {p['id'] for p in timetable['places']}
         for key, value in supplied.items():
@@ -253,8 +264,8 @@ def main():
             if not all(isinstance(value.get(k), (int, float)) and math.isfinite(value[k]) for k in ('lat', 'lon')):
                 raise ValueError(f'Neplatné souřadnice: {key}')
         places.update(supplied)
-    # The exact Beogradska boarding site and city-route terminals remain unverified.
-    needed = {i for r in timetable['routes'] if r['category'] == 'regional' for i in r['ordered_named_places']}
+    # City-route terminals are inside the map and need verified stops, not geocoded references.
+    needed = {i for r in timetable['routes'] if r['category'] != 'city' for i in r['ordered_named_places']}
     needed |= {d[k] for d in timetable['departures'] if d['origin_id'] == STATION or d['destination_id'] == STATION
                for k in ('origin_id', 'destination_id')}
     for p in timetable['places']:
@@ -274,12 +285,15 @@ def main():
     import numpy as np
     import pyarrow.parquet as pq
     from road_route import COST
-    def local_geometries(file, motor=False):
-        rows = pq.read_table(ROOT / 'data_all' / file, columns=['geometry', 'subtype', 'class'] if motor else ['geometry']).to_pylist()
-        geometries = shapely.from_wkb([r['geometry'] for r in rows if not motor or r['subtype'] == 'road' and r['class'] in COST])
+    def local_geometries(file, keep=lambda r: True):
+        rows = pq.read_table(ROOT / 'data_all' / file, columns=['geometry', 'subtype', 'class']).to_pylist()
+        geometries = shapely.from_wkb([r['geometry'] for r in rows if keep(r)])
         return shapely.transform(geometries, lambda c: np.column_stack(geo.to_local(c[:, 0], c[:, 1])))
-    buildings = shapely.union_all(shapely.buffer(shapely.make_valid(local_geometries('building.parquet')), -1))
-    roads = shapely.union_all(shapely.buffer(local_geometries('segment.parquet', motor=True), 12))
+    # Roofs/canopies (fuel stations, tolls) are passable; vehicles drive under them.
+    buildings = shapely.union_all(shapely.buffer(shapely.make_valid(
+        local_geometries('building.parquet', lambda r: r['class'] != 'roof')), -1))
+    roads = shapely.union_all(shapely.buffer(local_geometries(
+        'segment.parquet', lambda r: r['subtype'] == 'road' and r['class'] in COST), 12))
     result = compile_transport(timetable, places, get_route, area,
                                lambda lat, lon: tuple(float(v) for v in geo.to_local(lon, lat)),
                                buildings=buildings, roads=roads)
