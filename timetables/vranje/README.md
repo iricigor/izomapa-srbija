@@ -275,9 +275,46 @@ jejich testy ani sdílený runtime neupravuje.
 ## Další fáze: jízdní řád v mapě
 
 Navazující práci sleduje [issue #13](https://github.com/iricigor/izomapa-srbija/issues/13).
-Extrakce je dokončená; integrace do mapy zatím implementovaná není. Tento
-snapshot sám nezapíná MHD a neobsahuje souřadnice zastávek, geometrii ani
-ověřené příjezdy do Vranje.
+Extrakce je dokončená. První částečná integrace je v samostatném doplňku
+`jizdni_rady` nad `transport.json`, nikoli v GTFS nebo ve změně `mhd.py`.
+Původní `timetable.json` zůstává beze změny; nevkládáme do něj odhady příjezdů.
+
+Aktuální transportní snapshot má **87 použitelných záznamů ze 8 tras jízdního
+řádu**, sdílejících **3 směrové geometrie**. Dalších **527 z 614 odjezdů** má
+výslovný důvod vyřazení. Původních 80 pozdržených časových výskytů se neaktivuje.
+Městské/příměstské nástupní body včetně Beogradska Street nejsou ověřené;
+příslušné spoje zůstávají vyřazené. Některé meziměstské směry také neprošly
+kontrolou budov nebo přichycení k silnici. Toto není kompletní MHD Vranje.
+
+Hlavní AS je doložena [oblastí OSM](https://www.openstreetmap.org/way/1377771726).
+Referenční body ostatních sídel jsou z Nominatim/OSM, **ne ověřená nástupiště**.
+Automatické odhady příchozích autobusů byly uživatelem výslovně povolené;
+výpočet a omezení popisuje `doplnky/jizdni_rady/README.md`. Geometrie OSRM pro
+auta není oficiální autobusová trasa. Zdrojové URL, souřadnice, přichycení,
+otisky routovacích odpovědí a parametry odhadu jsou v `transport.json`.
+
+### Regenerace transportu
+
+```powershell
+$env:PYTHONUTF8 = '1'
+.\.venv\Scripts\python.exe nastroje\vranje_transport.py --download
+.\.venv\Scripts\python.exe nastroje\vranje_transport.py
+```
+
+První příkaz povoluje síť (OSM, Nominatim a OSRM), nejvýš jeden nový dotaz za
+1,1 sekundy. Odpovědi jsou v ignorovaném `build/vranje-transport/cache`; druhý
+příkaz vyžaduje tuto mezipaměť a nic nestahuje. Potřebuje také konfiguraci města
+a `data_all/building.parquet` a `segment.parquet` pro kontrolu tras.
+Změna externích zdrojů může změnit odhady; zveřejněný snapshot lze pro build
+doplňku použít offline bez opětovného geokódování/routování.
+
+`--locations <soubor>` přijímá výslovně doložené polohy podle existujících ID
+míst s poli `lat`, `lon`, `kind` (`bus_station` nebo `settlement_reference`),
+`source` a `note`. Tak lze doplnit neověřená nástupní místa a pojmenované body,
+nikoli obejít nevyřešené kandidáty PDF. Při chybě nebo nulovém výsledku se
+poslední dobrý transportní snapshot nepřepíše.
+
+Zbývá dokončit:
 
 - Nejasné položky řešit doloženými rozhodnutími popsanými výše. Nevyřešené
   kandidáty ponechat mimo použitelné odjezdy; překryvy nejsou automaticky
@@ -312,4 +349,5 @@ Před stavbou ověřit dostupnost potřebného kódu globálního datového prof
 (PR #3) a kompatibilitu zálohy. Potřebné ignorované vstupy obnovovat pouze do
 izolovaného worktree, zachovat existující soubory i schválení a před spuštěním
 prohlédnout vlastní programové soubory. Soukromé podklady a obsah zálohy
-necommitovat. Pro tento dokumentační draft obnova ani render nejsou potřeba.
+necommitovat. Městská data a schválené modely byly v pracovním worktree obnovené beze změny
+uživatelských schválení. Soukromé soubory zůstávají ignorované.
