@@ -271,3 +271,45 @@ soubory. Celá sada `sh tests/run.sh` není zelená: Python spustil 201 testů
 `tests\test-mhd-pulnoc.mjs` a `tests\test-plugins.mjs`. Obě stejné chyby byly
 zopakované i nad archivem nezměněného HEAD uvnitř tohoto worktree. Tato změna
 jejich testy ani sdílený runtime neupravuje.
+
+## Další fáze: jízdní řád v mapě
+
+Navazující práci sleduje [issue #13](https://github.com/iricigor/izomapa-srbija/issues/13).
+Extrakce je dokončená; integrace do mapy zatím implementovaná není. Tento
+snapshot sám nezapíná MHD a neobsahuje souřadnice zastávek, geometrii ani
+ověřené příjezdy do Vranje.
+
+- Nejasné položky řešit doloženými rozhodnutími popsanými výše. Nevyřešené
+  kandidáty ponechat mimo použitelné odjezdy; překryvy nejsou automaticky
+  samostatné fyzické autobusy.
+- Ověřit polohu hlavní AS a stanice v Beogradska Street jako dvou odlišných
+  nástupních míst, zachovat pojmenované počátky a geografické výjimky.
+- Předpočítat směrové trasy po silnicích, respektovat jednosměrky a oříznout
+  je na hranici mapy. Sdílet společné úseky, nikoli bez ověření obracet trasu.
+- Zvolit napojení na existující dopravní pipeline (místní GTFS, nebo adaptér
+  normalizovaných dat). Specifická pravidla Vranje nepatří do sdíleného runtime.
+- Meziměstský odchozí autobus se objeví na hlavní stanici 15 minut před
+  odjezdem, odjede podle jízdního řádu a zmizí na hranici mapy.
+- Příchozí autobus přijede na stanici v ověřený nebo výslovně odhadovaný čas,
+  zůstane 15 minut a zmizí. Čas v opačném sloupci PDF je odjezd z druhého města,
+  **nikoli příjezd do Vranje**; bez doložené jízdní doby jej nelze tak použít.
+- Zachovat pracovní dny, soboty, neděle a varianty tras. Před animací městských,
+  příměstských a návazných spojů potvrdit jejich provozní pravidla; časy
+  průjezdu AS u průběžných tras nedomýšlet.
+
+Provoz musí být označený jako plánovaný/odhadovaný, ne jako živé sledování.
+Před zveřejněním je nutná kontrola aktuálnosti a podmínek užití jízdního řádu,
+ověření hranic časových intervalů a půlnoci a vizuální kontrola tras v mapě.
+
+### Obnova existující mapy před integrací
+
+Místní záloha Vranje obsahuje konfiguraci města, data Overture, schválené modely
+a soukromá metadata modelů, ale ne dlaždice ani závislosti. Její návod upozorňuje
+na tehdy nepushnutou místní revizi kódu. Samotná obnova městských souborů proto
+nezaručuje přesně stejný výsledek.
+
+Před stavbou ověřit dostupnost potřebného kódu globálního datového profilu
+(PR #3) a kompatibilitu zálohy. Potřebné ignorované vstupy obnovovat pouze do
+izolovaného worktree, zachovat existující soubory i schválení a před spuštěním
+prohlédnout vlastní programové soubory. Soukromé podklady a obsah zálohy
+necommitovat. Pro tento dokumentační draft obnova ani render nejsou potřeba.
