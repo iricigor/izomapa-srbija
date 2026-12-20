@@ -279,8 +279,8 @@ Extrakce je dokončená. První částečná integrace je v samostatném doplňk
 `jizdni_rady` nad `transport.json`, nikoli v GTFS nebo ve změně `mhd.py`.
 Původní `timetable.json` zůstává beze změny; nevkládáme do něj odhady příjezdů.
 
-Aktuální transportní snapshot má **406 použitelných záznamů** na **21 směrových
-geometriích**. Dalších **208 z 614 odjezdů** má výslovný důvod vyřazení.
+Aktuální transportní snapshot má **529 použitelných záznamů** na **28 směrových
+geometriích**. Dalších **85 z 614 odjezdů** má výslovný důvod vyřazení.
 Původních 80 pozdržených časových výskytů se neaktivuje.
 
 Polohy zastávky v Beogradské ulici, Kosovské Kamenice a Svatého Prohora
