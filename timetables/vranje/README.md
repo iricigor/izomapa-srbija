@@ -279,8 +279,8 @@ Extrakce je dokončená. První částečná integrace je v samostatném doplňk
 `jizdni_rady` nad `transport.json`, nikoli v GTFS nebo ve změně `mhd.py`.
 Původní `timetable.json` zůstává beze změny; nevkládáme do něj odhady příjezdů.
 
-Aktuální transportní snapshot má **529 použitelných záznamů** na **28 směrových
-geometriích**. Dalších **85 z 614 odjezdů** má výslovný důvod vyřazení.
+Aktuální transportní snapshot má **567 použitelných záznamů** na **30 směrových
+geometriích**. Dalších **47 z 614 odjezdů** má výslovný důvod vyřazení.
 Původních 80 pozdržených časových výskytů se neaktivuje.
 
 Polohy zastávky v Beogradské ulici, Kosovské Kamenice a Svatého Prohora
@@ -289,9 +289,9 @@ konečné uvnitř mapy zůstávají vyřazené: referenční bod sídla uvnitř 
 zastávka, autobus smí začínat, končit a stát jen na ověřené zastávce. Vesnice
 hledá Nominatim latinkou i cyrilicí; ze stejnojmenných obcí bere tu nejbližší
 Vranji, jen když je zřetelně blíž než ostatní. Uživatel potvrdil zastávky
-Gornja Čaršija, Železnička stanica, Sobina, Bunuševac a Yumco, polohu Gornjeg
+Gornja Čaršija, Železnička stanica, Sobina, Bunuševac, Yumco a Balinovac, polohu Gornjeg
 Vrtogoše, Donje Trebešinje a výklad „Pautina“ jako Palestina (ulice Dušana
-Đorđevića). Chybí Balinovac. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
+Đorđevića) a zastávku Balinovac. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
 průniku budov neberou jako překážka. Toto není kompletní MHD Vranje.
 
 Hlavní AS je doložena [oblastí OSM](https://www.openstreetmap.org/way/1377771726).

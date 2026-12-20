@@ -75,5 +75,12 @@
     "kind": "bus_station",
     "source": "User-confirmed location (2026-12-20)",
     "note": "Yumco bus stop, confirmed by the map owner"
+  },
+  "place-70799cb4a5ffd946": {
+    "lat": 42.5675,
+    "lon": 21.9162,
+    "kind": "bus_station",
+    "source": "User-confirmed location (2026-12-20)",
+    "note": "Balinovac bus stop, confirmed by the map owner"
   }
 }

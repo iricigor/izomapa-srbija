@@ -189,6 +189,13 @@
       "source": "User-confirmed location (2026-12-20)",
       "note": "Yumco bus stop, confirmed by the map owner"
     },
+    "place-70799cb4a5ffd946": {
+      "lat": 42.5675,
+      "lon": 21.9162,
+      "kind": "bus_station",
+      "source": "User-confirmed location (2026-12-20)",
+      "note": "Balinovac bus stop, confirmed by the map owner"
+    },
     "place-076911f57b2ad219": {
       "lat": 42.5348244,
       "lon": 21.9462149,
@@ -10657,6 +10664,626 @@
         ]
       ],
       "length": 2294.46
+    },
+    {
+      "id": "shape-419b84170a85cf55",
+      "points": [
+        [
+          1163.23,
+          1130.4
+        ],
+        [
+          1168.07,
+          1109.83
+        ],
+        [
+          1170.69,
+          1102.53
+        ],
+        [
+          1167.49,
+          1099.66
+        ],
+        [
+          1165.53,
+          1096.67
+        ],
+        [
+          1164.05,
+          1093.58
+        ],
+        [
+          1161.18,
+          1072.79
+        ],
+        [
+          1159.05,
+          1065.38
+        ],
+        [
+          1155.6,
+          1055.43
+        ],
+        [
+          1145.03,
+          1030.11
+        ],
+        [
+          1134.69,
+          1009.21
+        ],
+        [
+          1120.67,
+          985.55
+        ],
+        [
+          1111.98,
+          972.06
+        ],
+        [
+          1095.01,
+          950.27
+        ],
+        [
+          1036.79,
+          882.82
+        ],
+        [
+          1030.64,
+          876.63
+        ],
+        [
+          1025.72,
+          873.87
+        ],
+        [
+          1021.54,
+          872.54
+        ],
+        [
+          1015.88,
+          871.54
+        ],
+        [
+          1010.88,
+          871.54
+        ],
+        [
+          1006.86,
+          872.1
+        ],
+        [
+          999.15,
+          875.41
+        ],
+        [
+          995.13,
+          878.07
+        ],
+        [
+          992.43,
+          880.94
+        ],
+        [
+          987.84,
+          887.91
+        ],
+        [
+          974.14,
+          913.12
+        ],
+        [
+          972.67,
+          915.22
+        ],
+        [
+          970.21,
+          917.1
+        ],
+        [
+          967.5,
+          917.99
+        ],
+        [
+          963.81,
+          918.21
+        ],
+        [
+          959.46,
+          917.65
+        ],
+        [
+          955.36,
+          916.22
+        ],
+        [
+          951.35,
+          913.56
+        ],
+        [
+          948.07,
+          910.36
+        ],
+        [
+          910.18,
+          859.6
+        ],
+        [
+          900.51,
+          850.65
+        ],
+        [
+          895.01,
+          846.33
+        ],
+        [
+          888.45,
+          842.57
+        ],
+        [
+          874.02,
+          835.83
+        ],
+        [
+          848.03,
+          825.21
+        ],
+        [
+          828.43,
+          816.04
+        ],
+        [
+          821.62,
+          811.94
+        ],
+        [
+          813.75,
+          806.53
+        ],
+        [
+          804.98,
+          799.34
+        ],
+        [
+          792.6,
+          782.64
+        ],
+        [
+          787.6,
+          777.22
+        ],
+        [
+          771.77,
+          767.27
+        ],
+        [
+          762.26,
+          762.74
+        ],
+        [
+          752.34,
+          759.42
+        ],
+        [
+          733.8,
+          754.67
+        ],
+        [
+          715.52,
+          751.35
+        ],
+        [
+          709.12,
+          749.91
+        ],
+        [
+          688.62,
+          747.81
+        ],
+        [
+          677.39,
+          747.92
+        ],
+        [
+          665.17,
+          749.47
+        ],
+        [
+          604.16,
+          765.84
+        ],
+        [
+          594.41,
+          767.6
+        ],
+        [
+          579.16,
+          769.26
+        ],
+        [
+          560.3,
+          770.59
+        ],
+        [
+          548.82,
+          770.26
+        ],
+        [
+          545.13,
+          769.6
+        ],
+        [
+          540.86,
+          767.27
+        ],
+        [
+          535.7,
+          763.85
+        ],
+        [
+          528.56,
+          758.43
+        ],
+        [
+          519.87,
+          748.7
+        ],
+        [
+          509.13,
+          738.41
+        ],
+        [
+          480.18,
+          722.71
+        ],
+        [
+          457.47,
+          712.98
+        ],
+        [
+          420.0,
+          687.44
+        ],
+        [
+          414.17,
+          682.68
+        ],
+        [
+          410.57,
+          678.92
+        ],
+        [
+          406.55,
+          673.4
+        ],
+        [
+          398.68,
+          657.25
+        ],
+        [
+          389.41,
+          634.47
+        ],
+        [
+          384.41,
+          620.98
+        ],
+        [
+          379.08,
+          610.92
+        ],
+        [
+          376.13,
+          606.39
+        ],
+        [
+          371.62,
+          600.86
+        ],
+        [
+          364.32,
+          595.0
+        ],
+        [
+          355.46,
+          586.6
+        ],
+        [
+          344.31,
+          573.22
+        ],
+        [
+          339.8,
+          563.26
+        ],
+        [
+          332.09,
+          543.8
+        ],
+        [
+          326.76,
+          531.53
+        ],
+        [
+          321.93,
+          522.24
+        ],
+        [
+          311.76,
+          508.09
+        ],
+        [
+          272.97,
+          472.04
+        ],
+        [
+          257.07,
+          456.34
+        ],
+        [
+          243.95,
+          444.18
+        ],
+        [
+          234.35,
+          437.1
+        ],
+        [
+          173.92,
+          405.59
+        ],
+        [
+          122.18,
+          378.05
+        ],
+        [
+          108.89,
+          371.42
+        ],
+        [
+          95.69,
+          367.99
+        ],
+        [
+          25.26,
+          355.5
+        ],
+        [
+          19.93,
+          353.51
+        ],
+        [
+          -1.64,
+          340.57
+        ],
+        [
+          -41.08,
+          316.24
+        ],
+        [
+          -63.47,
+          305.07
+        ],
+        [
+          -73.63,
+          300.87
+        ],
+        [
+          -86.18,
+          267.48
+        ],
+        [
+          -120.87,
+          193.17
+        ],
+        [
+          -153.34,
+          135.78
+        ],
+        [
+          -174.16,
+          102.83
+        ],
+        [
+          -190.97,
+          76.85
+        ],
+        [
+          -229.35,
+          22.56
+        ],
+        [
+          -275.43,
+          -35.72
+        ],
+        [
+          -289.13,
+          -54.62
+        ],
+        [
+          -350.87,
+          -133.91
+        ],
+        [
+          -388.51,
+          -132.14
+        ],
+        [
+          -386.79,
+          -148.83
+        ],
+        [
+          -384.33,
+          -186.87
+        ],
+        [
+          -384.16,
+          -202.68
+        ],
+        [
+          -385.23,
+          -212.08
+        ],
+        [
+          -386.79,
+          -219.05
+        ],
+        [
+          -512.65,
+          -631.93
+        ],
+        [
+          -519.21,
+          -640.44
+        ],
+        [
+          -521.43,
+          -642.88
+        ],
+        [
+          -522.74,
+          -644.98
+        ],
+        [
+          -524.79,
+          -649.4
+        ],
+        [
+          -527.25,
+          -650.95
+        ],
+        [
+          -528.97,
+          -653.16
+        ],
+        [
+          -529.96,
+          -655.81
+        ],
+        [
+          -529.87,
+          -660.13
+        ],
+        [
+          -529.46,
+          -660.79
+        ],
+        [
+          -533.32,
+          -673.51
+        ],
+        [
+          -542.34,
+          -693.74
+        ],
+        [
+          -584.89,
+          -776.12
+        ],
+        [
+          -616.71,
+          -841.36
+        ],
+        [
+          -630.32,
+          -867.23
+        ],
+        [
+          -689.03,
+          -986.1
+        ]
+      ],
+      "length": 3153.86
+    },
+    {
+      "id": "shape-4919f42663132f65",
+      "points": [
+        [
+          -1611.19,
+          -798.12
+        ],
+        [
+          -1600.53,
+          -785.74
+        ],
+        [
+          -1560.76,
+          -832.29
+        ],
+        [
+          -1494.18,
+          -907.7
+        ],
+        [
+          -1453.09,
+          -952.71
+        ],
+        [
+          -1352.56,
+          -1064.72
+        ],
+        [
+          -1322.47,
+          -1100.65
+        ],
+        [
+          -1271.63,
+          -1069.47
+        ],
+        [
+          -1233.17,
+          -1044.26
+        ],
+        [
+          -1219.23,
+          -1033.54
+        ],
+        [
+          -1207.43,
+          -1026.24
+        ],
+        [
+          -1168.15,
+          -1005.23
+        ],
+        [
+          -1144.45,
+          -994.83
+        ],
+        [
+          -979.23,
+          -906.26
+        ],
+        [
+          -770.7,
+          -791.6
+        ],
+        [
+          -768.74,
+          -800.56
+        ],
+        [
+          -747.91,
+          -855.18
+        ],
+        [
+          -716.99,
+          -930.04
+        ],
+        [
+          -699.04,
+          -971.5
+        ],
+        [
+          -695.35,
+          -978.03
+        ],
+        [
+          -689.03,
+          -986.1
+        ]
+      ],
+      "length": 1280.98
     },
     {
       "id": "shape-3bdc2c86a105f777",
@@ -29017,6 +29644,1716 @@
       }
     },
     {
+      "id": "departure-f15e752cc0dbab4b",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 21600,
+      "entry": 21600.0,
+      "exit": 21978.46,
+      "start": 20700.0,
+      "end": 22878.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-4469cf5d7ecfe7ed",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 25200,
+      "entry": 25200.0,
+      "exit": 25578.46,
+      "start": 24300.0,
+      "end": 26478.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d0129dc1d6857cd0",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 28800,
+      "entry": 28800.0,
+      "exit": 29178.46,
+      "start": 27900.0,
+      "end": 30078.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-2d18aaa574bb5c87",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 32400,
+      "entry": 32400.0,
+      "exit": 32778.46,
+      "start": 31500.0,
+      "end": 33678.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-f8f00361f2973bf2",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 39600,
+      "entry": 39600.0,
+      "exit": 39978.46,
+      "start": 38700.0,
+      "end": 40878.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-078a86c2c0086b8c",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 43200,
+      "entry": 43200.0,
+      "exit": 43578.46,
+      "start": 42300.0,
+      "end": 44478.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d90c5e875282b7a1",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 46800,
+      "entry": 46800.0,
+      "exit": 47178.46,
+      "start": 45900.0,
+      "end": 48078.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-43e727f3bd21f937",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 50400,
+      "entry": 50400.0,
+      "exit": 50778.46,
+      "start": 49500.0,
+      "end": 51678.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-997b94c5e197bab4",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 57600,
+      "entry": 57600.0,
+      "exit": 57978.46,
+      "start": 56700.0,
+      "end": 58878.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-ff416b5c1eaa1e44",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        5
+      ],
+      "departure": 68400,
+      "entry": 68400.0,
+      "exit": 68778.46,
+      "start": 67500.0,
+      "end": 69678.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-c41c91dfa21aabc4",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 21600,
+      "entry": 21600.0,
+      "exit": 21753.72,
+      "start": 20700.0,
+      "end": 22653.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-f61d3ce5ff43159b",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 25200,
+      "entry": 25200.0,
+      "exit": 25353.72,
+      "start": 24300.0,
+      "end": 26253.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-4e42cf70b513ee64",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 28800,
+      "entry": 28800.0,
+      "exit": 28953.72,
+      "start": 27900.0,
+      "end": 29853.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-25cfcf1cb76b7502",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 36000,
+      "entry": 36000.0,
+      "exit": 36153.72,
+      "start": 35100.0,
+      "end": 37053.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-e2248655a1569594",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 43200,
+      "entry": 43200.0,
+      "exit": 43353.72,
+      "start": 42300.0,
+      "end": 44253.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-fee33bbf6466434a",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 46800,
+      "entry": 46800.0,
+      "exit": 46953.72,
+      "start": 45900.0,
+      "end": 47853.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-602c27c3a38c8a6a",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 50400,
+      "entry": 50400.0,
+      "exit": 50553.72,
+      "start": 49500.0,
+      "end": 51453.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-5528c5a9e49b378d",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 54000,
+      "entry": 54000.0,
+      "exit": 54153.72,
+      "start": 53100.0,
+      "end": 55053.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-fce0381b7ceb690d",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        5
+      ],
+      "departure": 64800,
+      "entry": 64800.0,
+      "exit": 64953.72,
+      "start": 63900.0,
+      "end": 65853.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-34857426806a8d85",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 21600,
+      "entry": 21600.0,
+      "exit": 21978.46,
+      "start": 20700.0,
+      "end": 22878.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-5826afdf987d65ed",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 25200,
+      "entry": 25200.0,
+      "exit": 25578.46,
+      "start": 24300.0,
+      "end": 26478.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-9d6c16fe05039b27",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 28800,
+      "entry": 28800.0,
+      "exit": 29178.46,
+      "start": 27900.0,
+      "end": 30078.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-230878751739eb4f",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 32400,
+      "entry": 32400.0,
+      "exit": 32778.46,
+      "start": 31500.0,
+      "end": 33678.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-09beaee94d1a4540",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 39600,
+      "entry": 39600.0,
+      "exit": 39978.46,
+      "start": 38700.0,
+      "end": 40878.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-a7dfbfdd961e690f",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 43200,
+      "entry": 43200.0,
+      "exit": 43578.46,
+      "start": 42300.0,
+      "end": 44478.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-021025d91dcf05c8",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 46800,
+      "entry": 46800.0,
+      "exit": 47178.46,
+      "start": 45900.0,
+      "end": 48078.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-5ca313466b3b8b6a",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 50400,
+      "entry": 50400.0,
+      "exit": 50778.46,
+      "start": 49500.0,
+      "end": 51678.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-e08c862ecab7fe58",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 57600,
+      "entry": 57600.0,
+      "exit": 57978.46,
+      "start": 56700.0,
+      "end": 58878.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d2c82bbe4f52cf5a",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-419b84170a85cf55",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 68400,
+      "entry": 68400.0,
+      "exit": 68778.46,
+      "start": 67500.0,
+      "end": 69678.46,
+      "origin_id": "place-70799cb4a5ffd946",
+      "destination_id": "place-7a88694fa64b1b5f",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6111.6,
+        "before_seconds": 0.0,
+        "after_seconds": 352.58,
+        "routing_digest": "144a4963c081f358427fc1336a33f84d82969478a5dc56c473fc2abfa9738538",
+        "attachments": [
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-640d141193436c1a",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 21600,
+      "entry": 21600.0,
+      "exit": 21753.72,
+      "start": 20700.0,
+      "end": 22653.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-80d5fa552df625a2",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 25200,
+      "entry": 25200.0,
+      "exit": 25353.72,
+      "start": 24300.0,
+      "end": 26253.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-bfb178a03fb780de",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 28800,
+      "entry": 28800.0,
+      "exit": 28953.72,
+      "start": 27900.0,
+      "end": 29853.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-2815c3839e1c9b60",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 36000,
+      "entry": 36000.0,
+      "exit": 36153.72,
+      "start": 35100.0,
+      "end": 37053.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-9a5e2054845e9c5d",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 43200,
+      "entry": 43200.0,
+      "exit": 43353.72,
+      "start": 42300.0,
+      "end": 44253.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-fad83fe51c54a11a",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 46800,
+      "entry": 46800.0,
+      "exit": 46953.72,
+      "start": 45900.0,
+      "end": 47853.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-e77d89abf52c80e8",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 50400,
+      "entry": 50400.0,
+      "exit": 50553.72,
+      "start": 49500.0,
+      "end": 51453.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-1d0d71305b724f17",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 54000,
+      "entry": 54000.0,
+      "exit": 54153.72,
+      "start": 53100.0,
+      "end": 55053.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-25425809f89f419c",
+      "route_id": "sobina",
+      "name": "Balinovac — AS Vranje — Sobina",
+      "shape_id": "shape-4919f42663132f65",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 64800,
+      "entry": 64800.0,
+      "exit": 64953.72,
+      "start": 63900.0,
+      "end": 65853.72,
+      "origin_id": "place-7a88694fa64b1b5f",
+      "destination_id": "place-70799cb4a5ffd946",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 6116.4,
+        "before_seconds": 0.0,
+        "after_seconds": 577.91,
+        "routing_digest": "64c21b5d556b3d76e13f2cf77264aada30c176d4f5deeb432de032b51a84e131",
+        "attachments": [
+          {
+            "place_id": "place-7a88694fa64b1b5f",
+            "lon": 21.882538,
+            "lat": 42.550089,
+            "distance": 5.56507893
+          },
+          {
+            "place_id": "station-vranje-main",
+            "lon": 21.899854,
+            "lat": 42.544414,
+            "distance": 9.136891045
+          },
+          {
+            "place_id": "place-70799cb4a5ffd946",
+            "lon": 21.916373,
+            "lat": 42.56753,
+            "distance": 14.58913906
+          }
+        ]
+      }
+    },
+    {
       "id": "departure-e4f21c8e17481acd",
       "route_id": "soderce",
       "name": "Vranje — Soderce",
@@ -37361,196 +39698,6 @@
       "reason": "Route does not intersect the map"
     },
     {
-      "id": "departure-f15e752cc0dbab4b",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-4469cf5d7ecfe7ed",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-d0129dc1d6857cd0",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-2d18aaa574bb5c87",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-f8f00361f2973bf2",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-078a86c2c0086b8c",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-d90c5e875282b7a1",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-43e727f3bd21f937",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-997b94c5e197bab4",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-ff416b5c1eaa1e44",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-c41c91dfa21aabc4",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-f61d3ce5ff43159b",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-4e42cf70b513ee64",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-25cfcf1cb76b7502",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-e2248655a1569594",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-fee33bbf6466434a",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-602c27c3a38c8a6a",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-5528c5a9e49b378d",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-fce0381b7ceb690d",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-34857426806a8d85",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-5826afdf987d65ed",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-9d6c16fe05039b27",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-230878751739eb4f",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-09beaee94d1a4540",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-a7dfbfdd961e690f",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-021025d91dcf05c8",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-5ca313466b3b8b6a",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-e08c862ecab7fe58",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-d2c82bbe4f52cf5a",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-640d141193436c1a",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-80d5fa552df625a2",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-bfb178a03fb780de",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-2815c3839e1c9b60",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-9a5e2054845e9c5d",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-fad83fe51c54a11a",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-e77d89abf52c80e8",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-1d0d71305b724f17",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
-      "id": "departure-25425809f89f419c",
-      "route_id": "sobina",
-      "reason": "Unverified boarding point or waypoint: place-70799cb4a5ffd946"
-    },
-    {
       "id": "departure-d10cfb2b45c1f8b8",
       "route_id": "surdulica",
       "reason": "Geographic overrides require explicit route verification"
@@ -37726,5 +39873,5 @@
       ]
     ]
   },
-  "snapshot_id": "4b22a34810ecb79681e21ad3d22467b7717306dbf0eeaf4d6519f199e877fe76"
+  "snapshot_id": "a900bc5b2ce3756cdf95f623a0b06293aaefd40fc443371ee592570c20a3b3a7"
 }
