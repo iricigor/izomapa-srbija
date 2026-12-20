@@ -279,16 +279,18 @@ Extrakce je dokončená. První částečná integrace je v samostatném doplňk
 `jizdni_rady` nad `transport.json`, nikoli v GTFS nebo ve změně `mhd.py`.
 Původní `timetable.json` zůstává beze změny; nevkládáme do něj odhady příjezdů.
 
-Aktuální transportní snapshot má **319 použitelných záznamů** na **21 směrových
-geometriích**. Dalších **295 z 614 odjezdů** má výslovný důvod vyřazení.
+Aktuální transportní snapshot má **406 použitelných záznamů** na **21 směrových
+geometriích**. Dalších **208 z 614 odjezdů** má výslovný důvod vyřazení.
 Původních 80 pozdržených časových výskytů se neaktivuje.
 
 Polohy zastávky v Beogradské ulici, Kosovské Kamenice a Svatého Prohora
 Pčinjského potvrdil uživatel (`locations.json`). Městské linky a příměstské
 konečné uvnitř mapy zůstávají vyřazené: referenční bod sídla uvnitř mapy není
-zastávka, autobus smí začínat, končit a stát jen na ověřené zastávce. Chybí
-polohy např. Pautiny, Vranjské Banje, Bresnice, Trebešinje, Buštranje a Gornjeg
-Vrtogoše. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
+zastávka, autobus smí začínat, končit a stát jen na ověřené zastávce. Vesnice
+hledá Nominatim latinkou i cyrilicí; ze stejnojmenných obcí bere tu nejbližší
+Vranji, jen když je zřetelně blíž než ostatní. V OSM chybí Pautina a Gornji
+Vrtogoš (je jen Vrtogoš); „Trebešinje“ je nejednoznačné (Gornje/Donje).
+Gornja Čaršija a Železnička stanica potřebují ověřené zastávky. Střechy (`class: roof`, přístřešky čerpacích stanic) se při kontrole
 průniku budov neberou jako překážka. Toto není kompletní MHD Vranje.
 
 Hlavní AS je doložena [oblastí OSM](https://www.openstreetmap.org/way/1377771726).

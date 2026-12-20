@@ -58,34 +58,60 @@ def norm(name):
     return ''.join(c for c in unicodedata.normalize('NFKD', name.casefold()) if not unicodedata.combining(c))
 
 
+LATIN_TO_CYR = [('lj', 'љ'), ('nj', 'њ'), ('dž', 'џ'), *zip('abvgdđežzijklmnoprstćufhcčš', 'абвгдђежзијклмнопрстћуфхцчш')]
+VRANJE = (42.5573, 21.9022)
+
+
+def cyrillic(text):
+    out = text.lower()
+    for a, b in LATIN_TO_CYR:
+        out = out.replace(a, b)
+    return out
+
+
+def km(lat, lon):
+    return math.hypot((lat - VRANJE[0]) * 111.32, (lon - VRANJE[1]) * 111.32 * math.cos(math.radians(VRANJE[0])))
+
+
 def locate(place, sources):
-    query = place['name'] + (', Kosovo' if place['name'] == 'Kosovska Kamenica' else ', Serbia')
-    url = 'https://nominatim.openstreetmap.org/search?' + urlencode({
-        'q': query, 'format': 'jsonv2', 'namedetails': 1, 'limit': 10,
-    })
-    candidates = sources.get(url)
+    country = ', Kosovo' if place['name'] == 'Kosovska Kamenica' else ', Serbia'
+    wanted = {norm(place['name']), norm(cyrillic(place['name']))}
+    far = place['name'] in {'Beograd', 'Novi Sad', 'Niš', 'Kragujevac', 'Bor'}
     matches = []
-    for item in candidates:
-        names = [item.get('name', ''), *item.get('namedetails', {}).values()]
-        if not any(norm(place['name']) == norm(n) for n in names):
-            continue
-        lat, lon = float(item['lat']), float(item['lon'])
-        if not (42 < lat < 46.5 and 19 < lon < 23.5):
-            continue
-        if place['name'] not in {'Beograd', 'Novi Sad', 'Niš', 'Kragujevac', 'Bor'} and not (42.05 < lat < 43.1 and 21.2 < lon < 22.7):
-            continue
-        if item.get('category') not in {'place', 'boundary'}:
-            continue
-        matches.append(item)
-    # Settlement nodes are preferable to administrative-area centroids.
-    nodes = [p for p in matches if p['osm_type'] == 'node']
-    matches = nodes or matches
-    if len(matches) != 1:
+    # OSM names in Serbia are Cyrillic; Latin search misses some villages.
+    for query in (place['name'], cyrillic(place['name'])):
+        url = 'https://nominatim.openstreetmap.org/search?' + urlencode({
+            'q': query + country, 'format': 'jsonv2', 'namedetails': 1, 'limit': 10,
+        })
+        for item in sources.get(url):
+            names = [item.get('name', ''), *item.get('namedetails', {}).values()]
+            if not wanted & {norm(n) for n in names} or item.get('category') not in {'place', 'boundary'}:
+                continue
+            lat, lon = float(item['lat']), float(item['lon'])
+            if not (42 < lat < 46.5 and 19 < lon < 23.5) or (not far and km(lat, lon) > 40):
+                continue
+            if all(p['osm_id'] != item['osm_id'] for p in matches):
+                matches.append(item)
+        if matches:
+            break
+    if not matches:
         return None
-    p = matches[0]
+    # Prefer exact main names (village over "Gradska opština …"), then nodes, then nearest to Vranje.
+    exact = [p for p in matches if norm(p.get('name', '')) in wanted]
+    matches = exact or matches
+    matches.sort(key=lambda p: (p['osm_type'] != 'node', km(float(p['lat']), float(p['lon']))))
+    best = matches[0]
+    bl, bo = float(best['lat']), float(best['lon'])
+    # Same-named villages elsewhere are accepted only if clearly farther than the nearest one.
+    for other in matches[1:]:
+        ol, oo = float(other['lat']), float(other['lon'])
+        apart = math.hypot((ol - bl) * 111.32, (oo - bo) * 82)
+        if apart > 3 and km(ol, oo) < 1.5 * km(bl, bo):
+            return None
+    p = best
     return {'lat': float(p['lat']), 'lon': float(p['lon']), 'kind': 'settlement_reference',
             'source': f'https://www.openstreetmap.org/{p["osm_type"]}/{p["osm_id"]}',
-            'note': 'Settlement reference, not a verified boarding stop outside Vranje'}
+            'note': 'Settlement reference nearest Vranje, not a verified boarding stop'}
 
 
 def main_station(sources):

@@ -133,211 +133,1195 @@
       "source": "User-confirmed location (2026-12-20)",
       "note": "Sveti Prohor Pčinjski reference point outside the map, confirmed by the map owner"
     },
+    "place-076911f57b2ad219": {
+      "lat": 42.5348244,
+      "lon": 21.9462149,
+      "kind": "settlement_reference",
+      "source": "https://www.openstreetmap.org/relation/6657624",
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
+    },
+    "place-07ee7c4f14c9e96e": {
+      "lat": 42.5694103,
+      "lon": 21.9620014,
+      "kind": "settlement_reference",
+      "source": "https://www.openstreetmap.org/relation/6657876",
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
+    },
     "place-0d43dc4fce237151": {
       "lat": 42.5121994,
       "lon": 21.9206035,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657636",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-109b1f60f426c259": {
       "lat": 42.6919329,
       "lon": 22.1701473,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6662606",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-15027967f048db92": {
       "lat": 42.364,
       "lon": 22.0831315,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6649405",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-21de22f17ea5b26f": {
       "lat": 42.5594337,
       "lon": 22.1750868,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6659477",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-3b512dc6e821cd10": {
       "lat": 42.7058676,
       "lon": 22.0586214,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6662729",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
+    },
+    "place-411b4370debefa36": {
+      "lat": 42.5542476,
+      "lon": 21.9985969,
+      "kind": "settlement_reference",
+      "source": "https://www.openstreetmap.org/relation/6659547",
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-4207d43d4fccd232": {
       "lat": 45.2551338,
       "lon": 19.8451756,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/9273976",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-431943c85df649ac": {
       "lat": 42.4916667,
       "lon": 21.8536111,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657518",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-4aaf682bce9491d6": {
       "lat": 42.617807,
       "lon": 21.943526,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657938",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-4e58c8792ae6220a": {
       "lat": 42.5756385,
       "lon": 21.9761807,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/node/4456402931",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-5607d933c0937fff": {
       "lat": 42.552545,
       "lon": 21.855072,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6656234",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-5957373cf232af94": {
       "lat": 44.8178131,
       "lon": 20.4568974,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/node/60571493",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-5d0110c50fbac758": {
       "lat": 42.4686111,
       "lon": 21.8427778,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657516",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-5de12acb5638c8c1": {
       "lat": 42.5761111,
       "lon": 21.9297222,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657866",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-61e54bda847de6c1": {
       "lat": 44.0131786,
       "lon": 20.9196353,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/8015154",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-6594505528d2974e": {
       "lat": 42.3858333,
       "lon": 22.0225,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6649823",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-686653604bd853bb": {
       "lat": 42.4598455,
       "lon": 21.7671276,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6656122",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-6b16f4029df4784d": {
       "lat": 42.4686791,
       "lon": 21.969093,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657673",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-780d9fca236b49b2": {
       "lat": 42.7424311,
       "lon": 21.8159558,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6659266",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-7a60203d93771bab": {
       "lat": 44.0778456,
       "lon": 22.0991779,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6319385",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-7de8e48fc17b0d64": {
       "lat": 42.389722,
       "lon": 21.888889,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6649862",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
+    },
+    "place-875a7173e91150d4": {
+      "lat": 42.425809,
+      "lon": 21.920396,
+      "kind": "settlement_reference",
+      "source": "https://www.openstreetmap.org/relation/6657435",
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-96800ac6f5906ea8": {
       "lat": 42.4169444,
       "lon": 21.9877778,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657372",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-9fd7979c4a4784e4": {
       "lat": 43.3211301,
       "lon": 21.8959232,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/11538321",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-a6959c6099af7386": {
       "lat": 42.7143463,
       "lon": 21.8572011,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6659298",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-b068d6cc5efd1cf6": {
       "lat": 42.4666802,
       "lon": 22.0480462,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657573",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-ba4efe33b50da775": {
       "lat": 42.362631,
       "lon": 21.856187,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6649983",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-cb06a88d31576254": {
       "lat": 42.5105655,
       "lon": 22.0705285,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6659481",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-d07c346da6174288": {
       "lat": 42.4480556,
       "lon": 21.9144444,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657561",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-f221d1035f398520": {
       "lat": 42.5025907,
       "lon": 21.9472617,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6657632",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     },
     "place-f570aaf705d5c5e9": {
       "lat": 42.4142996,
       "lon": 22.2246525,
       "kind": "settlement_reference",
       "source": "https://www.openstreetmap.org/relation/6649463",
-      "note": "Settlement reference, not a verified boarding stop outside Vranje"
+      "note": "Settlement reference nearest Vranje, not a verified boarding stop"
     }
   },
   "shapes": [
+    {
+      "id": "shape-f4516aec1f6eea45",
+      "points": [
+        [
+          -396.95,
+          -619.21
+        ],
+        [
+          -472.39,
+          -650.84
+        ],
+        [
+          -497.16,
+          -659.35
+        ],
+        [
+          -513.72,
+          -661.23
+        ],
+        [
+          -512.82,
+          -658.47
+        ],
+        [
+          -512.82,
+          -655.7
+        ],
+        [
+          -513.8,
+          -653.05
+        ],
+        [
+          -513.97,
+          -647.96
+        ],
+        [
+          -512.65,
+          -631.93
+        ],
+        [
+          -460.91,
+          -462.31
+        ],
+        [
+          -450.75,
+          -462.42
+        ],
+        [
+          -443.37,
+          -460.98
+        ],
+        [
+          -401.55,
+          -446.5
+        ],
+        [
+          -360.3,
+          -430.58
+        ],
+        [
+          -302.98,
+          -409.23
+        ],
+        [
+          -230.83,
+          -380.15
+        ],
+        [
+          -212.38,
+          -372.41
+        ],
+        [
+          -200.65,
+          -366.0
+        ],
+        [
+          -139.73,
+          -325.2
+        ],
+        [
+          -125.54,
+          -316.02
+        ],
+        [
+          -89.21,
+          -290.04
+        ],
+        [
+          -55.84,
+          -265.6
+        ],
+        [
+          41.16,
+          -199.7
+        ],
+        [
+          49.2,
+          -192.07
+        ],
+        [
+          111.68,
+          -237.51
+        ],
+        [
+          235.34,
+          -328.52
+        ],
+        [
+          253.46,
+          -342.34
+        ],
+        [
+          266.08,
+          -348.53
+        ],
+        [
+          326.44,
+          -369.21
+        ],
+        [
+          382.85,
+          -388.0
+        ],
+        [
+          464.6,
+          -416.64
+        ],
+        [
+          490.84,
+          -426.59
+        ],
+        [
+          494.78,
+          -429.14
+        ],
+        [
+          498.63,
+          -432.12
+        ],
+        [
+          508.39,
+          -440.42
+        ],
+        [
+          517.57,
+          -449.04
+        ],
+        [
+          533.48,
+          -465.52
+        ],
+        [
+          560.21,
+          -490.73
+        ],
+        [
+          581.29,
+          -514.72
+        ],
+        [
+          588.58,
+          -524.12
+        ],
+        [
+          610.15,
+          -531.53
+        ],
+        [
+          648.12,
+          -545.24
+        ],
+        [
+          864.84,
+          -624.3
+        ],
+        [
+          964.96,
+          -658.47
+        ],
+        [
+          1028.42,
+          -680.58
+        ],
+        [
+          1043.02,
+          -685.01
+        ],
+        [
+          1102.47,
+          -704.91
+        ],
+        [
+          1135.27,
+          -715.52
+        ],
+        [
+          1187.26,
+          -734.1
+        ],
+        [
+          1211.12,
+          -743.72
+        ],
+        [
+          1231.12,
+          -750.69
+        ],
+        [
+          1269.58,
+          -764.73
+        ],
+        [
+          1415.95,
+          -812.72
+        ],
+        [
+          1464.9,
+          -831.41
+        ],
+        [
+          1485.98,
+          -839.81
+        ],
+        [
+          1613.48,
+          -897.75
+        ],
+        [
+          1628.16,
+          -904.94
+        ],
+        [
+          1637.76,
+          -910.58
+        ],
+        [
+          1646.04,
+          -916.0
+        ],
+        [
+          1693.92,
+          -952.04
+        ],
+        [
+          1706.88,
+          -959.45
+        ],
+        [
+          1718.44,
+          -964.32
+        ],
+        [
+          1730.41,
+          -967.96
+        ],
+        [
+          1740.58,
+          -969.51
+        ],
+        [
+          1753.86,
+          -969.96
+        ],
+        [
+          1771.08,
+          -969.29
+        ],
+        [
+          1811.18,
+          -966.31
+        ],
+        [
+          1824.14,
+          -966.53
+        ],
+        [
+          1831.93,
+          -967.41
+        ],
+        [
+          1840.21,
+          -969.29
+        ],
+        [
+          1847.59,
+          -971.95
+        ],
+        [
+          1898.59,
+          -1001.58
+        ],
+        [
+          1912.2,
+          -1007.77
+        ],
+        [
+          1936.8,
+          -1014.96
+        ],
+        [
+          1949.51,
+          -1017.17
+        ],
+        [
+          2110.64,
+          -1051.34
+        ],
+        [
+          2121.87,
+          -1055.32
+        ],
+        [
+          2129.91,
+          -1057.64
+        ],
+        [
+          2170.83,
+          -1067.26
+        ],
+        [
+          2181.08,
+          -1070.36
+        ],
+        [
+          2182.72,
+          -1059.85
+        ],
+        [
+          2184.52,
+          -1051.01
+        ],
+        [
+          2187.06,
+          -1041.83
+        ],
+        [
+          2190.34,
+          -1032.76
+        ],
+        [
+          2200.02,
+          -1011.64
+        ],
+        [
+          2207.81,
+          -998.26
+        ],
+        [
+          2214.61,
+          -987.87
+        ],
+        [
+          2238.23,
+          -964.32
+        ],
+        [
+          2248.64,
+          -954.47
+        ],
+        [
+          2284.64,
+          -922.52
+        ],
+        [
+          2564.83,
+          -685.78
+        ],
+        [
+          2706.36,
+          -571.23
+        ],
+        [
+          2719.89,
+          -560.17
+        ],
+        [
+          2737.27,
+          -545.35
+        ],
+        [
+          2751.95,
+          -532.08
+        ],
+        [
+          2764.91,
+          -517.71
+        ],
+        [
+          2778.44,
+          -499.57
+        ],
+        [
+          2792.87,
+          -475.14
+        ],
+        [
+          2809.35,
+          -451.69
+        ],
+        [
+          2827.22,
+          -432.57
+        ],
+        [
+          2840.43,
+          -421.18
+        ],
+        [
+          2856.42,
+          -409.9
+        ],
+        [
+          2903.32,
+          -385.9
+        ],
+        [
+          2975.97,
+          -346.76
+        ],
+        [
+          3038.04,
+          -309.28
+        ],
+        [
+          3099.71,
+          -268.36
+        ],
+        [
+          3159.81,
+          -231.65
+        ],
+        [
+          3182.28,
+          -220.37
+        ],
+        [
+          3209.42,
+          -210.2
+        ],
+        [
+          3228.12,
+          -205.67
+        ],
+        [
+          3249.02,
+          -201.91
+        ],
+        [
+          3279.04,
+          -197.6
+        ],
+        [
+          3344.22,
+          -190.74
+        ],
+        [
+          3360.38,
+          -188.2
+        ],
+        [
+          3375.06,
+          -184.22
+        ],
+        [
+          3388.67,
+          -179.02
+        ],
+        [
+          3399.98,
+          -173.38
+        ],
+        [
+          3411.63,
+          -166.08
+        ],
+        [
+          3421.3,
+          -158.78
+        ],
+        [
+          3432.05,
+          -148.94
+        ],
+        [
+          3450.0,
+          -130.6
+        ]
+      ],
+      "length": 4880.42
+    },
+    {
+      "id": "shape-562fe3c1541d7073",
+      "points": [
+        [
+          3450.0,
+          -130.6
+        ],
+        [
+          3432.05,
+          -148.94
+        ],
+        [
+          3421.3,
+          -158.78
+        ],
+        [
+          3411.63,
+          -166.08
+        ],
+        [
+          3399.98,
+          -173.38
+        ],
+        [
+          3388.67,
+          -179.02
+        ],
+        [
+          3375.06,
+          -184.22
+        ],
+        [
+          3360.38,
+          -188.2
+        ],
+        [
+          3344.22,
+          -190.74
+        ],
+        [
+          3279.04,
+          -197.6
+        ],
+        [
+          3249.02,
+          -201.91
+        ],
+        [
+          3228.12,
+          -205.67
+        ],
+        [
+          3209.42,
+          -210.2
+        ],
+        [
+          3182.28,
+          -220.37
+        ],
+        [
+          3159.81,
+          -231.65
+        ],
+        [
+          3099.71,
+          -268.36
+        ],
+        [
+          3038.04,
+          -309.28
+        ],
+        [
+          2975.97,
+          -346.76
+        ],
+        [
+          2903.32,
+          -385.9
+        ],
+        [
+          2856.42,
+          -409.9
+        ],
+        [
+          2840.43,
+          -421.18
+        ],
+        [
+          2827.22,
+          -432.57
+        ],
+        [
+          2809.35,
+          -451.69
+        ],
+        [
+          2792.87,
+          -475.14
+        ],
+        [
+          2778.44,
+          -499.57
+        ],
+        [
+          2764.91,
+          -517.71
+        ],
+        [
+          2751.95,
+          -532.08
+        ],
+        [
+          2737.27,
+          -545.35
+        ],
+        [
+          2719.89,
+          -560.17
+        ],
+        [
+          2706.36,
+          -571.23
+        ],
+        [
+          2564.83,
+          -685.78
+        ],
+        [
+          2284.64,
+          -922.52
+        ],
+        [
+          2248.64,
+          -954.47
+        ],
+        [
+          2238.23,
+          -964.32
+        ],
+        [
+          2214.61,
+          -987.87
+        ],
+        [
+          2207.81,
+          -998.26
+        ],
+        [
+          2200.02,
+          -1011.64
+        ],
+        [
+          2190.34,
+          -1032.76
+        ],
+        [
+          2187.06,
+          -1041.83
+        ],
+        [
+          2184.52,
+          -1051.01
+        ],
+        [
+          2182.72,
+          -1059.85
+        ],
+        [
+          2142.62,
+          -1053.11
+        ],
+        [
+          2123.27,
+          -1050.45
+        ],
+        [
+          2110.64,
+          -1051.34
+        ],
+        [
+          1949.51,
+          -1017.17
+        ],
+        [
+          1936.8,
+          -1014.96
+        ],
+        [
+          1912.2,
+          -1007.77
+        ],
+        [
+          1898.59,
+          -1001.58
+        ],
+        [
+          1847.59,
+          -971.95
+        ],
+        [
+          1840.21,
+          -969.29
+        ],
+        [
+          1831.93,
+          -967.41
+        ],
+        [
+          1824.14,
+          -966.53
+        ],
+        [
+          1811.18,
+          -966.31
+        ],
+        [
+          1771.08,
+          -969.29
+        ],
+        [
+          1753.86,
+          -969.96
+        ],
+        [
+          1740.58,
+          -969.51
+        ],
+        [
+          1730.41,
+          -967.96
+        ],
+        [
+          1718.44,
+          -964.32
+        ],
+        [
+          1706.88,
+          -959.45
+        ],
+        [
+          1693.92,
+          -952.04
+        ],
+        [
+          1646.04,
+          -916.0
+        ],
+        [
+          1637.76,
+          -910.58
+        ],
+        [
+          1628.16,
+          -904.94
+        ],
+        [
+          1613.48,
+          -897.75
+        ],
+        [
+          1485.98,
+          -839.81
+        ],
+        [
+          1464.9,
+          -831.41
+        ],
+        [
+          1415.95,
+          -812.72
+        ],
+        [
+          1269.58,
+          -764.73
+        ],
+        [
+          1231.12,
+          -750.69
+        ],
+        [
+          1211.12,
+          -743.72
+        ],
+        [
+          1187.26,
+          -734.1
+        ],
+        [
+          1135.27,
+          -715.52
+        ],
+        [
+          1102.47,
+          -704.91
+        ],
+        [
+          1043.02,
+          -685.01
+        ],
+        [
+          1028.42,
+          -680.58
+        ],
+        [
+          964.96,
+          -658.47
+        ],
+        [
+          864.84,
+          -624.3
+        ],
+        [
+          610.15,
+          -531.53
+        ],
+        [
+          574.65,
+          -519.26
+        ],
+        [
+          567.35,
+          -517.6
+        ],
+        [
+          564.64,
+          -517.15
+        ],
+        [
+          540.45,
+          -515.27
+        ],
+        [
+          501.99,
+          -515.61
+        ],
+        [
+          489.94,
+          -516.05
+        ],
+        [
+          477.8,
+          -517.6
+        ],
+        [
+          395.23,
+          -521.8
+        ],
+        [
+          370.14,
+          -523.79
+        ],
+        [
+          324.3,
+          -528.21
+        ],
+        [
+          307.08,
+          -529.1
+        ],
+        [
+          264.94,
+          -530.09
+        ],
+        [
+          66.42,
+          -542.37
+        ],
+        [
+          43.46,
+          -543.36
+        ],
+        [
+          -10.33,
+          -546.9
+        ],
+        [
+          -161.45,
+          -553.64
+        ],
+        [
+          -162.36,
+          -550.99
+        ],
+        [
+          -164.0,
+          -548.67
+        ],
+        [
+          -166.21,
+          -546.9
+        ],
+        [
+          -168.75,
+          -545.9
+        ],
+        [
+          -171.62,
+          -545.57
+        ],
+        [
+          -174.33,
+          -546.12
+        ],
+        [
+          -176.79,
+          -547.34
+        ],
+        [
+          -178.76,
+          -549.22
+        ],
+        [
+          -180.31,
+          -551.65
+        ],
+        [
+          -180.97,
+          -554.53
+        ],
+        [
+          -185.81,
+          -560.06
+        ],
+        [
+          -189.66,
+          -563.04
+        ],
+        [
+          -235.09,
+          -574.65
+        ],
+        [
+          -271.82,
+          -584.49
+        ],
+        [
+          -283.3,
+          -586.48
+        ],
+        [
+          -291.75,
+          -587.37
+        ],
+        [
+          -304.62,
+          -587.92
+        ],
+        [
+          -311.27,
+          -588.81
+        ],
+        [
+          -316.84,
+          -590.13
+        ],
+        [
+          -365.22,
+          -605.95
+        ],
+        [
+          -396.95,
+          -619.21
+        ]
+      ],
+      "length": 4319.24
+    },
     {
       "id": "shape-e9f525c7180df136",
       "points": [
@@ -2197,7 +3181,7 @@
       "length": 4073.55
     },
     {
-      "id": "shape-f4516aec1f6eea45",
+      "id": "shape-78aac3d4a4f3c7cd",
       "points": [
         [
           -396.95,
@@ -2228,906 +3212,646 @@
           -653.05
         ],
         [
-          -513.97,
-          -647.96
+          -515.36,
+          -651.06
         ],
         [
-          -512.65,
-          -631.93
+          -517.41,
+          -649.51
         ],
         [
-          -460.91,
-          -462.31
+          -519.87,
+          -648.74
         ],
         [
-          -450.75,
-          -462.42
+          -522.41,
+          -648.74
         ],
         [
-          -443.37,
-          -460.98
+          -524.79,
+          -649.4
         ],
         [
-          -401.55,
-          -446.5
+          -527.25,
+          -650.95
         ],
         [
-          -360.3,
-          -430.58
+          -528.97,
+          -653.16
         ],
         [
-          -302.98,
-          -409.23
+          -529.96,
+          -655.81
         ],
         [
-          -230.83,
-          -380.15
+          -529.87,
+          -660.13
         ],
         [
-          -212.38,
-          -372.41
+          -529.46,
+          -660.79
         ],
         [
-          -200.65,
-          -366.0
+          -533.32,
+          -673.51
         ],
         [
-          -139.73,
-          -325.2
+          -542.34,
+          -693.74
         ],
         [
-          -125.54,
-          -316.02
+          -584.89,
+          -776.12
         ],
         [
-          -89.21,
-          -290.04
+          -616.71,
+          -841.36
         ],
         [
-          -55.84,
-          -265.6
+          -630.32,
+          -867.23
         ],
         [
-          41.16,
-          -199.7
+          -689.03,
+          -986.1
         ],
         [
-          49.2,
-          -192.07
+          -713.47,
+          -1036.52
         ],
         [
-          111.68,
-          -237.51
+          -716.67,
+          -1042.49
         ],
         [
-          235.34,
-          -328.52
+          -666.4,
+          -1103.09
         ],
         [
-          253.46,
-          -342.34
+          -630.9,
+          -1146.54
         ],
         [
-          266.08,
-          -348.53
+          -563.58,
+          -1221.29
         ],
         [
-          326.44,
-          -369.21
+          -507.16,
+          -1283.21
         ],
         [
-          382.85,
-          -388.0
+          -440.91,
+          -1341.15
         ],
         [
-          464.6,
-          -416.64
+          -403.27,
+          -1367.36
         ],
         [
-          490.84,
-          -426.59
+          -382.03,
+          -1381.4
         ],
         [
-          494.78,
-          -429.14
+          -364.57,
+          -1391.02
         ],
         [
-          498.63,
-          -432.12
+          -347.02,
+          -1396.11
         ],
         [
-          508.39,
-          -440.42
+          -333.49,
+          -1398.43
         ],
         [
-          517.57,
-          -449.04
+          -322.58,
+          -1399.87
         ],
         [
-          533.48,
-          -465.52
+          -311.35,
+          -1400.53
         ],
         [
-          560.21,
-          -490.73
+          -304.05,
+          -1402.96
         ],
         [
-          581.29,
-          -514.72
+          -296.92,
+          -1403.29
         ],
         [
-          588.58,
-          -524.12
+          -290.68,
+          -1406.83
         ],
         [
-          610.15,
-          -531.53
+          -282.73,
+          -1412.47
         ],
         [
-          648.12,
-          -545.24
+          -279.29,
+          -1415.24
         ],
         [
-          864.84,
-          -624.3
+          -272.07,
+          -1422.2
         ],
         [
-          964.96,
-          -658.47
+          -276.83,
+          -1443.43
         ],
         [
-          1028.42,
-          -680.58
+          -365.22,
+          -1820.49
         ],
         [
-          1043.02,
-          -685.01
+          -370.63,
+          -1846.36
         ],
         [
-          1102.47,
-          -704.91
+          -385.64,
+          -1904.42
         ],
         [
-          1135.27,
-          -715.52
+          -394.49,
+          -1942.12
         ],
         [
-          1187.26,
-          -734.1
+          -411.39,
+          -2026.38
         ],
         [
-          1211.12,
-          -743.72
+          -421.8,
+          -2069.39
         ],
         [
-          1231.12,
-          -750.69
+          -423.85,
+          -2079.34
         ],
         [
-          1269.58,
-          -764.73
+          -443.69,
+          -2164.6
         ],
         [
-          1415.95,
-          -812.72
+          -505.85,
+          -2440.48
         ],
         [
-          1464.9,
-          -831.41
+          -513.88,
+          -2466.46
         ],
         [
-          1485.98,
-          -839.81
+          -551.6,
+          -2560.23
         ],
         [
-          1613.48,
-          -897.75
+          -604.57,
+          -2687.39
         ],
         [
-          1628.16,
-          -904.94
+          -647.38,
+          -2787.46
         ],
         [
-          1637.76,
-          -910.58
+          -675.91,
+          -2851.15
         ],
         [
-          1646.04,
-          -916.0
+          -684.36,
+          -2872.27
         ],
         [
-          1693.92,
-          -952.04
+          -732.0,
+          -2983.84
         ],
         [
-          1706.88,
-          -959.45
+          -801.45,
+          -3128.14
         ],
         [
-          1718.44,
-          -964.32
-        ],
-        [
-          1730.41,
-          -967.96
-        ],
-        [
-          1740.58,
-          -969.51
-        ],
-        [
-          1753.86,
-          -969.96
-        ],
-        [
-          1771.08,
-          -969.29
-        ],
-        [
-          1811.18,
-          -966.31
-        ],
-        [
-          1824.14,
-          -966.53
-        ],
-        [
-          1831.93,
-          -967.41
-        ],
-        [
-          1840.21,
-          -969.29
-        ],
-        [
-          1847.59,
-          -971.95
-        ],
-        [
-          1898.59,
-          -1001.58
-        ],
-        [
-          1912.2,
-          -1007.77
-        ],
-        [
-          1936.8,
-          -1014.96
-        ],
-        [
-          1949.51,
-          -1017.17
-        ],
-        [
-          2110.64,
-          -1051.34
-        ],
-        [
-          2121.87,
-          -1055.32
-        ],
-        [
-          2129.91,
-          -1057.64
-        ],
-        [
-          2170.83,
-          -1067.26
-        ],
-        [
-          2181.08,
-          -1070.36
-        ],
-        [
-          2182.72,
-          -1059.85
-        ],
-        [
-          2184.52,
-          -1051.01
-        ],
-        [
-          2187.06,
-          -1041.83
-        ],
-        [
-          2190.34,
-          -1032.76
-        ],
-        [
-          2200.02,
-          -1011.64
-        ],
-        [
-          2207.81,
-          -998.26
-        ],
-        [
-          2214.61,
-          -987.87
-        ],
-        [
-          2238.23,
-          -964.32
-        ],
-        [
-          2248.64,
-          -954.47
-        ],
-        [
-          2284.64,
-          -922.52
-        ],
-        [
-          2564.83,
-          -685.78
-        ],
-        [
-          2706.36,
-          -571.23
-        ],
-        [
-          2719.89,
-          -560.17
-        ],
-        [
-          2737.27,
-          -545.35
-        ],
-        [
-          2751.95,
-          -532.08
-        ],
-        [
-          2764.91,
-          -517.71
-        ],
-        [
-          2778.44,
-          -499.57
-        ],
-        [
-          2792.87,
-          -475.14
-        ],
-        [
-          2809.35,
-          -451.69
-        ],
-        [
-          2827.22,
-          -432.57
-        ],
-        [
-          2840.43,
-          -421.18
-        ],
-        [
-          2856.42,
-          -409.9
-        ],
-        [
-          2903.32,
-          -385.9
-        ],
-        [
-          2975.97,
-          -346.76
-        ],
-        [
-          3038.04,
-          -309.28
-        ],
-        [
-          3099.71,
-          -268.36
-        ],
-        [
-          3159.81,
-          -231.65
-        ],
-        [
-          3182.28,
-          -220.37
-        ],
-        [
-          3209.42,
-          -210.2
-        ],
-        [
-          3228.12,
-          -205.67
-        ],
-        [
-          3249.02,
-          -201.91
-        ],
-        [
-          3279.04,
-          -197.6
-        ],
-        [
-          3344.22,
-          -190.74
-        ],
-        [
-          3360.38,
-          -188.2
-        ],
-        [
-          3375.06,
-          -184.22
-        ],
-        [
-          3388.67,
-          -179.02
-        ],
-        [
-          3399.98,
-          -173.38
-        ],
-        [
-          3411.63,
-          -166.08
-        ],
-        [
-          3421.3,
-          -158.78
-        ],
-        [
-          3432.05,
-          -148.94
-        ],
-        [
-          3450.0,
-          -130.6
+          -960.65,
+          -3450.0
         ]
       ],
-      "length": 4880.42
+      "length": 3336.55
     },
     {
-      "id": "shape-562fe3c1541d7073",
+      "id": "shape-00fafaa3a5f9a037",
       "points": [
         [
-          3450.0,
-          -130.6
+          141.51,
+          -3450.0
         ],
         [
-          3432.05,
-          -148.94
+          151.21,
+          -3423.48
         ],
         [
-          3421.3,
-          -158.78
+          167.03,
+          -3385.33
         ],
         [
-          3411.63,
-          -166.08
+          198.11,
+          -3320.43
         ],
         [
-          3399.98,
-          -173.38
+          202.78,
+          -3311.69
         ],
         [
-          3388.67,
-          -179.02
+          225.58,
+          -3274.76
         ],
         [
-          3375.06,
-          -184.22
+          230.33,
+          -3266.25
         ],
         [
-          3360.38,
-          -188.2
+          241.49,
+          -3249.11
         ],
         [
-          3344.22,
-          -190.74
+          250.51,
+          -3236.39
         ],
         [
-          3279.04,
-          -197.6
+          264.61,
+          -3217.92
         ],
         [
-          3249.02,
-          -201.91
+          278.14,
+          -3198.35
         ],
         [
-          3228.12,
-          -205.67
+          292.57,
+          -3179.67
         ],
         [
-          3209.42,
-          -210.2
+          306.26,
+          -3163.3
         ],
         [
-          3182.28,
-          -220.37
+          313.89,
+          -3160.32
         ],
         [
-          3159.81,
-          -231.65
+          321.84,
+          -3155.67
         ],
         [
-          3099.71,
-          -268.36
+          329.22,
+          -3148.93
         ],
         [
-          3038.04,
-          -309.28
+          334.96,
+          -3144.39
         ],
         [
-          2975.97,
-          -346.76
+          339.64,
+          -3141.41
         ],
         [
-          2903.32,
-          -385.9
+          344.97,
+          -3138.75
         ],
         [
-          2856.42,
-          -409.9
+          351.45,
+          -3136.43
         ],
         [
-          2840.43,
-          -421.18
+          357.92,
+          -3134.77
         ],
         [
-          2827.22,
-          -432.57
+          364.4,
+          -3134.0
         ],
         [
-          2809.35,
-          -451.69
+          384.33,
+          -3133.11
         ],
         [
-          2792.87,
-          -475.14
+          387.11,
+          -3133.78
         ],
         [
-          2778.44,
-          -499.57
+          392.28,
+          -3131.9
         ],
         [
-          2764.91,
-          -517.71
+          403.35,
+          -3125.82
         ],
         [
-          2751.95,
-          -532.08
+          406.3,
+          -3123.49
         ],
         [
-          2737.27,
-          -545.35
+          409.58,
+          -3119.96
         ],
         [
-          2719.89,
-          -560.17
+          412.12,
+          -3116.09
         ],
         [
-          2706.36,
-          -571.23
+          416.22,
+          -3106.02
         ],
         [
-          2564.83,
-          -685.78
+          415.4,
+          -3101.71
         ],
         [
-          2284.64,
-          -922.52
+          414.42,
+          -3097.62
         ],
         [
-          2248.64,
-          -954.47
+          413.03,
+          -3093.97
         ],
         [
-          2238.23,
-          -964.32
+          408.93,
+          -3087.45
         ],
         [
-          2214.61,
-          -987.87
+          406.63,
+          -3084.13
         ],
         [
-          2207.81,
-          -998.26
+          382.36,
+          -3055.71
         ],
         [
-          2200.02,
-          -1011.64
+          377.85,
+          -3048.64
         ],
         [
-          2190.34,
-          -1032.76
+          375.22,
+          -3043.44
         ],
         [
-          2187.06,
-          -1041.83
+          373.58,
+          -3037.47
         ],
         [
-          2184.52,
-          -1051.01
+          369.08,
+          -3015.13
         ],
         [
-          2182.72,
-          -1059.85
+          365.22,
+          -2981.41
         ],
         [
-          2142.62,
-          -1053.11
+          363.66,
+          -2973.45
         ],
         [
-          2123.27,
-          -1050.45
+          358.33,
+          -2957.08
         ],
         [
-          2110.64,
-          -1051.34
+          349.23,
+          -2934.52
         ],
         [
-          1949.51,
-          -1017.17
+          330.78,
+          -2890.74
         ],
         [
-          1936.8,
-          -1014.96
+          318.4,
+          -2865.64
         ],
         [
-          1912.2,
-          -1007.77
+          300.77,
+          -2827.93
         ],
         [
-          1898.59,
-          -1001.58
+          277.97,
+          -2785.14
         ],
         [
-          1847.59,
-          -971.95
+          257.15,
+          -2742.12
         ],
         [
-          1840.21,
-          -969.29
+          247.72,
+          -2718.68
         ],
         [
-          1831.93,
-          -967.41
+          237.8,
+          -2692.48
         ],
         [
-          1824.14,
-          -966.53
+          231.32,
+          -2670.03
         ],
         [
-          1811.18,
-          -966.31
+          224.59,
+          -2640.95
         ],
         [
-          1771.08,
-          -969.29
+          221.89,
+          -2626.13
         ],
         [
-          1753.86,
-          -969.96
+          217.71,
+          -2598.6
         ],
         [
-          1740.58,
-          -969.51
+          215.74,
+          -2581.13
         ],
         [
-          1730.41,
-          -967.96
+          214.92,
+          -2571.51
         ],
         [
-          1718.44,
-          -964.32
+          210.98,
+          -2493.22
         ],
         [
-          1706.88,
-          -959.45
+          209.42,
+          -2443.91
         ],
         [
-          1693.92,
-          -952.04
+          208.69,
+          -2434.51
         ],
         [
-          1646.04,
-          -916.0
+          207.62,
+          -2427.1
         ],
         [
-          1637.76,
-          -910.58
+          206.47,
+          -2420.13
         ],
         [
-          1628.16,
-          -904.94
+          182.77,
+          -2329.02
         ],
         [
-          1613.48,
-          -897.75
+          178.92,
+          -2308.12
         ],
         [
-          1485.98,
-          -839.81
+          168.83,
+          -2234.37
         ],
         [
-          1464.9,
-          -831.41
+          164.73,
+          -2210.6
         ],
         [
-          1415.95,
-          -812.72
+          155.14,
+          -2166.48
         ],
         [
-          1269.58,
-          -764.73
+          130.87,
+          -2081.11
         ],
         [
-          1231.12,
-          -750.69
+          106.35,
+          -1998.18
         ],
         [
-          1211.12,
-          -743.72
+          66.25,
+          -1883.85
         ],
         [
-          1187.26,
-          -734.1
+          23.21,
+          -1740.21
         ],
         [
-          1135.27,
-          -715.52
+          16.73,
+          -1714.12
         ],
         [
-          1102.47,
-          -704.91
+          17.88,
+          -1701.51
         ],
         [
-          1043.02,
-          -685.01
+          -12.14,
+          -1601.0
         ],
         [
-          1028.42,
-          -680.58
+          -19.19,
+          -1582.65
         ],
         [
-          964.96,
-          -658.47
+          -25.42,
+          -1568.16
         ],
         [
-          864.84,
-          -624.3
+          -31.73,
+          -1554.78
         ],
         [
-          610.15,
-          -531.53
+          -37.72,
+          -1544.72
         ],
         [
-          574.65,
-          -519.26
+          -68.71,
+          -1495.73
         ],
         [
-          567.35,
-          -517.6
+          -92.66,
+          -1455.49
         ],
         [
-          564.64,
-          -517.15
+          -104.96,
+          -1430.61
         ],
         [
-          540.45,
-          -515.27
+          -109.63,
+          -1419.22
         ],
         [
-          501.99,
-          -515.61
+          -114.14,
+          -1404.62
         ],
         [
-          489.94,
-          -516.05
+          -123.98,
+          -1367.69
         ],
         [
-          477.8,
-          -517.6
+          -130.21,
+          -1357.96
         ],
         [
-          395.23,
-          -521.8
+          -137.43,
+          -1345.58
         ],
         [
-          370.14,
-          -523.79
+          -186.63,
+          -1138.69
         ],
         [
-          324.3,
-          -528.21
+          -204.59,
+          -1080.75
         ],
         [
-          307.08,
-          -529.1
+          -213.11,
+          -1036.19
         ],
         [
-          264.94,
-          -530.09
+          -220.33,
+          -1002.02
         ],
         [
-          66.42,
-          -542.37
+          -226.4,
+          -975.48
         ],
         [
-          43.46,
-          -543.36
+          -235.25,
+          -939.99
         ],
         [
-          -10.33,
-          -546.9
+          -237.14,
+          -930.81
         ],
         [
-          -161.45,
-          -553.64
+          -246.9,
+          -893.99
         ],
         [
-          -162.36,
-          -550.99
+          -248.95,
+          -885.03
         ],
         [
-          -164.0,
-          -548.67
+          -260.43,
+          -840.58
         ],
         [
-          -166.21,
-          -546.9
+          -267.64,
+          -786.4
         ],
         [
-          -168.75,
-          -545.9
+          -271.58,
+          -745.71
         ],
         [
-          -171.62,
-          -545.57
+          -273.55,
+          -652.94
         ],
         [
-          -174.33,
-          -546.12
+          -273.96,
+          -641.88
         ],
         [
-          -176.79,
-          -547.34
+          -275.35,
+          -632.82
         ],
         [
-          -178.76,
-          -549.22
+          -286.17,
+          -613.13
         ],
         [
-          -180.31,
-          -551.65
+          -296.1,
+          -595.88
         ],
         [
-          -180.97,
-          -554.53
-        ],
-        [
-          -185.81,
-          -560.06
-        ],
-        [
-          -189.66,
-          -563.04
-        ],
-        [
-          -235.09,
-          -574.65
-        ],
-        [
-          -271.82,
-          -584.49
-        ],
-        [
-          -283.3,
-          -586.48
-        ],
-        [
-          -291.75,
-          -587.37
+          -299.38,
+          -591.9
         ],
         [
           -304.62,
@@ -3150,7 +3874,7 @@
           -619.21
         ]
       ],
-      "length": 4319.24
+      "length": 3210.48
     },
     {
       "id": "shape-3b8a7ee890b771d5",
@@ -10951,705 +11675,2921 @@
         ]
       ],
       "length": 6470.63
-    },
-    {
-      "id": "shape-78aac3d4a4f3c7cd",
-      "points": [
-        [
-          -396.95,
-          -619.21
-        ],
-        [
-          -472.39,
-          -650.84
-        ],
-        [
-          -497.16,
-          -659.35
-        ],
-        [
-          -513.72,
-          -661.23
-        ],
-        [
-          -512.82,
-          -658.47
-        ],
-        [
-          -512.82,
-          -655.7
-        ],
-        [
-          -513.8,
-          -653.05
-        ],
-        [
-          -515.36,
-          -651.06
-        ],
-        [
-          -517.41,
-          -649.51
-        ],
-        [
-          -519.87,
-          -648.74
-        ],
-        [
-          -522.41,
-          -648.74
-        ],
-        [
-          -524.79,
-          -649.4
-        ],
-        [
-          -527.25,
-          -650.95
-        ],
-        [
-          -528.97,
-          -653.16
-        ],
-        [
-          -529.96,
-          -655.81
-        ],
-        [
-          -529.87,
-          -660.13
-        ],
-        [
-          -529.46,
-          -660.79
-        ],
-        [
-          -533.32,
-          -673.51
-        ],
-        [
-          -542.34,
-          -693.74
-        ],
-        [
-          -584.89,
-          -776.12
-        ],
-        [
-          -616.71,
-          -841.36
-        ],
-        [
-          -630.32,
-          -867.23
-        ],
-        [
-          -689.03,
-          -986.1
-        ],
-        [
-          -713.47,
-          -1036.52
-        ],
-        [
-          -716.67,
-          -1042.49
-        ],
-        [
-          -666.4,
-          -1103.09
-        ],
-        [
-          -630.9,
-          -1146.54
-        ],
-        [
-          -563.58,
-          -1221.29
-        ],
-        [
-          -507.16,
-          -1283.21
-        ],
-        [
-          -440.91,
-          -1341.15
-        ],
-        [
-          -403.27,
-          -1367.36
-        ],
-        [
-          -382.03,
-          -1381.4
-        ],
-        [
-          -364.57,
-          -1391.02
-        ],
-        [
-          -347.02,
-          -1396.11
-        ],
-        [
-          -333.49,
-          -1398.43
-        ],
-        [
-          -322.58,
-          -1399.87
-        ],
-        [
-          -311.35,
-          -1400.53
-        ],
-        [
-          -304.05,
-          -1402.96
-        ],
-        [
-          -296.92,
-          -1403.29
-        ],
-        [
-          -290.68,
-          -1406.83
-        ],
-        [
-          -282.73,
-          -1412.47
-        ],
-        [
-          -279.29,
-          -1415.24
-        ],
-        [
-          -272.07,
-          -1422.2
-        ],
-        [
-          -276.83,
-          -1443.43
-        ],
-        [
-          -365.22,
-          -1820.49
-        ],
-        [
-          -370.63,
-          -1846.36
-        ],
-        [
-          -385.64,
-          -1904.42
-        ],
-        [
-          -394.49,
-          -1942.12
-        ],
-        [
-          -411.39,
-          -2026.38
-        ],
-        [
-          -421.8,
-          -2069.39
-        ],
-        [
-          -423.85,
-          -2079.34
-        ],
-        [
-          -443.69,
-          -2164.6
-        ],
-        [
-          -505.85,
-          -2440.48
-        ],
-        [
-          -513.88,
-          -2466.46
-        ],
-        [
-          -551.6,
-          -2560.23
-        ],
-        [
-          -604.57,
-          -2687.39
-        ],
-        [
-          -647.38,
-          -2787.46
-        ],
-        [
-          -675.91,
-          -2851.15
-        ],
-        [
-          -684.36,
-          -2872.27
-        ],
-        [
-          -732.0,
-          -2983.84
-        ],
-        [
-          -801.45,
-          -3128.14
-        ],
-        [
-          -960.65,
-          -3450.0
-        ]
-      ],
-      "length": 3336.55
-    },
-    {
-      "id": "shape-00fafaa3a5f9a037",
-      "points": [
-        [
-          141.51,
-          -3450.0
-        ],
-        [
-          151.21,
-          -3423.48
-        ],
-        [
-          167.03,
-          -3385.33
-        ],
-        [
-          198.11,
-          -3320.43
-        ],
-        [
-          202.78,
-          -3311.69
-        ],
-        [
-          225.58,
-          -3274.76
-        ],
-        [
-          230.33,
-          -3266.25
-        ],
-        [
-          241.49,
-          -3249.11
-        ],
-        [
-          250.51,
-          -3236.39
-        ],
-        [
-          264.61,
-          -3217.92
-        ],
-        [
-          278.14,
-          -3198.35
-        ],
-        [
-          292.57,
-          -3179.67
-        ],
-        [
-          306.26,
-          -3163.3
-        ],
-        [
-          313.89,
-          -3160.32
-        ],
-        [
-          321.84,
-          -3155.67
-        ],
-        [
-          329.22,
-          -3148.93
-        ],
-        [
-          334.96,
-          -3144.39
-        ],
-        [
-          339.64,
-          -3141.41
-        ],
-        [
-          344.97,
-          -3138.75
-        ],
-        [
-          351.45,
-          -3136.43
-        ],
-        [
-          357.92,
-          -3134.77
-        ],
-        [
-          364.4,
-          -3134.0
-        ],
-        [
-          384.33,
-          -3133.11
-        ],
-        [
-          387.11,
-          -3133.78
-        ],
-        [
-          392.28,
-          -3131.9
-        ],
-        [
-          403.35,
-          -3125.82
-        ],
-        [
-          406.3,
-          -3123.49
-        ],
-        [
-          409.58,
-          -3119.96
-        ],
-        [
-          412.12,
-          -3116.09
-        ],
-        [
-          416.22,
-          -3106.02
-        ],
-        [
-          415.4,
-          -3101.71
-        ],
-        [
-          414.42,
-          -3097.62
-        ],
-        [
-          413.03,
-          -3093.97
-        ],
-        [
-          408.93,
-          -3087.45
-        ],
-        [
-          406.63,
-          -3084.13
-        ],
-        [
-          382.36,
-          -3055.71
-        ],
-        [
-          377.85,
-          -3048.64
-        ],
-        [
-          375.22,
-          -3043.44
-        ],
-        [
-          373.58,
-          -3037.47
-        ],
-        [
-          369.08,
-          -3015.13
-        ],
-        [
-          365.22,
-          -2981.41
-        ],
-        [
-          363.66,
-          -2973.45
-        ],
-        [
-          358.33,
-          -2957.08
-        ],
-        [
-          349.23,
-          -2934.52
-        ],
-        [
-          330.78,
-          -2890.74
-        ],
-        [
-          318.4,
-          -2865.64
-        ],
-        [
-          300.77,
-          -2827.93
-        ],
-        [
-          277.97,
-          -2785.14
-        ],
-        [
-          257.15,
-          -2742.12
-        ],
-        [
-          247.72,
-          -2718.68
-        ],
-        [
-          237.8,
-          -2692.48
-        ],
-        [
-          231.32,
-          -2670.03
-        ],
-        [
-          224.59,
-          -2640.95
-        ],
-        [
-          221.89,
-          -2626.13
-        ],
-        [
-          217.71,
-          -2598.6
-        ],
-        [
-          215.74,
-          -2581.13
-        ],
-        [
-          214.92,
-          -2571.51
-        ],
-        [
-          210.98,
-          -2493.22
-        ],
-        [
-          209.42,
-          -2443.91
-        ],
-        [
-          208.69,
-          -2434.51
-        ],
-        [
-          207.62,
-          -2427.1
-        ],
-        [
-          206.47,
-          -2420.13
-        ],
-        [
-          182.77,
-          -2329.02
-        ],
-        [
-          178.92,
-          -2308.12
-        ],
-        [
-          168.83,
-          -2234.37
-        ],
-        [
-          164.73,
-          -2210.6
-        ],
-        [
-          155.14,
-          -2166.48
-        ],
-        [
-          130.87,
-          -2081.11
-        ],
-        [
-          106.35,
-          -1998.18
-        ],
-        [
-          66.25,
-          -1883.85
-        ],
-        [
-          23.21,
-          -1740.21
-        ],
-        [
-          16.73,
-          -1714.12
-        ],
-        [
-          17.88,
-          -1701.51
-        ],
-        [
-          -12.14,
-          -1601.0
-        ],
-        [
-          -19.19,
-          -1582.65
-        ],
-        [
-          -25.42,
-          -1568.16
-        ],
-        [
-          -31.73,
-          -1554.78
-        ],
-        [
-          -37.72,
-          -1544.72
-        ],
-        [
-          -68.71,
-          -1495.73
-        ],
-        [
-          -92.66,
-          -1455.49
-        ],
-        [
-          -104.96,
-          -1430.61
-        ],
-        [
-          -109.63,
-          -1419.22
-        ],
-        [
-          -114.14,
-          -1404.62
-        ],
-        [
-          -123.98,
-          -1367.69
-        ],
-        [
-          -130.21,
-          -1357.96
-        ],
-        [
-          -137.43,
-          -1345.58
-        ],
-        [
-          -186.63,
-          -1138.69
-        ],
-        [
-          -204.59,
-          -1080.75
-        ],
-        [
-          -213.11,
-          -1036.19
-        ],
-        [
-          -220.33,
-          -1002.02
-        ],
-        [
-          -226.4,
-          -975.48
-        ],
-        [
-          -235.25,
-          -939.99
-        ],
-        [
-          -237.14,
-          -930.81
-        ],
-        [
-          -246.9,
-          -893.99
-        ],
-        [
-          -248.95,
-          -885.03
-        ],
-        [
-          -260.43,
-          -840.58
-        ],
-        [
-          -267.64,
-          -786.4
-        ],
-        [
-          -271.58,
-          -745.71
-        ],
-        [
-          -273.55,
-          -652.94
-        ],
-        [
-          -273.96,
-          -641.88
-        ],
-        [
-          -275.35,
-          -632.82
-        ],
-        [
-          -286.17,
-          -613.13
-        ],
-        [
-          -296.1,
-          -595.88
-        ],
-        [
-          -299.38,
-          -591.9
-        ],
-        [
-          -304.62,
-          -587.92
-        ],
-        [
-          -311.27,
-          -588.81
-        ],
-        [
-          -316.84,
-          -590.13
-        ],
-        [
-          -365.22,
-          -605.95
-        ],
-        [
-          -396.95,
-          -619.21
-        ]
-      ],
-      "length": 3210.48
     }
   ],
   "trips": [
+    {
+      "id": "departure-68a13b64493e9be1",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 21000,
+      "entry": 21000.0,
+      "exit": 21585.65,
+      "start": 20100.0,
+      "end": 21585.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-db5bc986d28ba8c8",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 26400,
+      "entry": 26400.0,
+      "exit": 26985.65,
+      "start": 25500.0,
+      "end": 26985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-1a7196914be5b34e",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 37200,
+      "entry": 37200.0,
+      "exit": 37785.65,
+      "start": 36300.0,
+      "end": 37785.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-1801bef67f26b4c2",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 45000,
+      "entry": 45000.0,
+      "exit": 45585.65,
+      "start": 44100.0,
+      "end": 45585.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-384a189de96cf663",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 48300,
+      "entry": 48300.0,
+      "exit": 48885.65,
+      "start": 47400.0,
+      "end": 48885.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-bc1eb5705fadf5d4",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 51300,
+      "entry": 51300.0,
+      "exit": 51885.65,
+      "start": 50400.0,
+      "end": 51885.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-98a949710bced0cb",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 54900,
+      "entry": 54900.0,
+      "exit": 55485.65,
+      "start": 54000.0,
+      "end": 55485.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d0558da9e2d2d855",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 68400,
+      "entry": 68400.0,
+      "exit": 68985.65,
+      "start": 67500.0,
+      "end": 68985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-82569e80f5a22abf",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 76500,
+      "entry": 76500.0,
+      "exit": 77085.65,
+      "start": 75600.0,
+      "end": 77085.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-2f88b9e5b07f35dc",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        5
+      ],
+      "departure": 80100,
+      "entry": 80100.0,
+      "exit": 80685.65,
+      "start": 79200.0,
+      "end": 80685.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d3eb9527a2c38367",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 18000,
+      "entry": 18798.2,
+      "exit": 19316.51,
+      "start": 18798.2,
+      "end": 20216.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-94c852cbb9992c82",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 22800,
+      "entry": 23598.2,
+      "exit": 24116.51,
+      "start": 23598.2,
+      "end": 25016.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-5b43d7834975d63c",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 32400,
+      "entry": 33198.2,
+      "exit": 33716.51,
+      "start": 33198.2,
+      "end": 34616.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-0b74fc70f569856c",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 42600,
+      "entry": 43398.2,
+      "exit": 43916.51,
+      "start": 43398.2,
+      "end": 44816.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-a8b2a3acf2de366f",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 47100,
+      "entry": 47898.2,
+      "exit": 48416.51,
+      "start": 47898.2,
+      "end": 49316.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-cc5d3eca9bd7dc62",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 50700,
+      "entry": 51498.2,
+      "exit": 52016.51,
+      "start": 51498.2,
+      "end": 52916.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-ce40c25f6cc2278d",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 53100,
+      "entry": 53898.2,
+      "exit": 54416.51,
+      "start": 53898.2,
+      "end": 55316.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-42284454609c5a32",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 64800,
+      "entry": 65598.2,
+      "exit": 66116.51,
+      "start": 65598.2,
+      "end": 67016.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-0e8d59f16994e9a0",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 76500,
+      "entry": 77298.2,
+      "exit": 77816.51,
+      "start": 77298.2,
+      "end": 78716.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-e5f6f36a7cd28c3e",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        5
+      ],
+      "departure": 79200,
+      "entry": 79998.2,
+      "exit": 80516.51,
+      "start": 79998.2,
+      "end": 81416.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d6a018cd1d1bfe7d",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 18900,
+      "entry": 18900.0,
+      "exit": 19485.65,
+      "start": 18000.0,
+      "end": 19485.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-0a50bddee917f5c3",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 21000,
+      "entry": 21000.0,
+      "exit": 21585.65,
+      "start": 20100.0,
+      "end": 21585.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-8449c939fb55cba9",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 22800,
+      "entry": 22800.0,
+      "exit": 23385.65,
+      "start": 21900.0,
+      "end": 23385.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-c8534308948be065",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 26400,
+      "entry": 26400.0,
+      "exit": 26985.65,
+      "start": 25500.0,
+      "end": 26985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-995a12d8033071b1",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 32400,
+      "entry": 32400.0,
+      "exit": 32985.65,
+      "start": 31500.0,
+      "end": 32985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-1756911a3973023e",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 37200,
+      "entry": 37200.0,
+      "exit": 37785.65,
+      "start": 36300.0,
+      "end": 37785.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-ed7cb243cf2022e9",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 42600,
+      "entry": 42600.0,
+      "exit": 43185.65,
+      "start": 41700.0,
+      "end": 43185.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-87992206cdb16688",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 45000,
+      "entry": 45000.0,
+      "exit": 45585.65,
+      "start": 44100.0,
+      "end": 45585.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-dcfea39fb08f0fa1",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 48300,
+      "entry": 48300.0,
+      "exit": 48885.65,
+      "start": 47400.0,
+      "end": 48885.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-0e334fe8b4476d5d",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 51300,
+      "entry": 51300.0,
+      "exit": 51885.65,
+      "start": 50400.0,
+      "end": 51885.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-bdabf0ca6d89142d",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 54900,
+      "entry": 54900.0,
+      "exit": 55485.65,
+      "start": 54000.0,
+      "end": 55485.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-f5d41576eba72e3b",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 62400,
+      "entry": 62400.0,
+      "exit": 62985.65,
+      "start": 61500.0,
+      "end": 62985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-614c2f8e0594e440",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 68400,
+      "entry": 68400.0,
+      "exit": 68985.65,
+      "start": 67500.0,
+      "end": 68985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-548a3738165ecadc",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 70800,
+      "entry": 70800.0,
+      "exit": 71385.65,
+      "start": 69900.0,
+      "end": 71385.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-002dbeafac22e8d0",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 76500,
+      "entry": 76500.0,
+      "exit": 77085.65,
+      "start": 75600.0,
+      "end": 77085.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-6339069a4a729743",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 80100,
+      "entry": 80100.0,
+      "exit": 80685.65,
+      "start": 79200.0,
+      "end": 80685.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 11442.7,
+        "before_seconds": 0.0,
+        "after_seconds": 783.94,
+        "routing_digest": "da312e668208f2ef460ad2507ac30173d4dd5fe4f6fdefe1863668c4def5f6d4",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-4f127fac6a1063b7",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 18000,
+      "entry": 18798.2,
+      "exit": 19316.51,
+      "start": 18798.2,
+      "end": 20216.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-4d2ec1db6b8a6695",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 20700,
+      "entry": 21498.2,
+      "exit": 22016.51,
+      "start": 21498.2,
+      "end": 22916.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-0df3aea418cf8bf4",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 22800,
+      "entry": 23598.2,
+      "exit": 24116.51,
+      "start": 23598.2,
+      "end": 25016.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-add64640f3421d4d",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 25500,
+      "entry": 26298.2,
+      "exit": 26816.51,
+      "start": 26298.2,
+      "end": 27716.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-c9973a4e4ec45f8e",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 32400,
+      "entry": 33198.2,
+      "exit": 33716.51,
+      "start": 33198.2,
+      "end": 34616.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-874de3e7f1d4255d",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 37200,
+      "entry": 37998.2,
+      "exit": 38516.51,
+      "start": 37998.2,
+      "end": 39416.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-5bb0084e764627bf",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 42600,
+      "entry": 43398.2,
+      "exit": 43916.51,
+      "start": 43398.2,
+      "end": 44816.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-b893118d77eb9b5a",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 45000,
+      "entry": 45798.2,
+      "exit": 46316.51,
+      "start": 45798.2,
+      "end": 47216.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-6480c30c14272864",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 47100,
+      "entry": 47898.2,
+      "exit": 48416.51,
+      "start": 47898.2,
+      "end": 49316.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-6d1ce5aaf408d1b7",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 50700,
+      "entry": 51498.2,
+      "exit": 52016.51,
+      "start": 51498.2,
+      "end": 52916.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-20b707f6a0fab5c5",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 53100,
+      "entry": 53898.2,
+      "exit": 54416.51,
+      "start": 53898.2,
+      "end": 55316.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-b895557e9db22864",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 59400,
+      "entry": 60198.2,
+      "exit": 60716.51,
+      "start": 60198.2,
+      "end": 61616.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-dbf8f1ce68dd3773",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 64800,
+      "entry": 65598.2,
+      "exit": 66116.51,
+      "start": 65598.2,
+      "end": 67016.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-898c990d55d2c643",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 73800,
+      "entry": 74598.2,
+      "exit": 75116.51,
+      "start": 74598.2,
+      "end": 76016.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-b0c2c5facf7d5bbb",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 76500,
+      "entry": 77298.2,
+      "exit": 77816.51,
+      "start": 77298.2,
+      "end": 78716.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-8d7106c3f76f363e",
+      "route_id": "banja",
+      "name": "Vranje — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 79200,
+      "entry": 79998.2,
+      "exit": 80516.51,
+      "start": 79998.2,
+      "end": 81416.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 10998.7,
+        "before_seconds": 798.2,
+        "after_seconds": 0.0,
+        "routing_digest": "d3a34485aa4f6584a58af34fa90e476ba9dc75831f8870d2f4e715ae2a6f0b32",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-b3200c8e97b30b3d",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 21000,
+      "entry": 21000.0,
+      "exit": 21585.65,
+      "start": 20100.0,
+      "end": 21585.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-abdb1ff336e85bc0",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 26400,
+      "entry": 26400.0,
+      "exit": 26985.65,
+      "start": 25500.0,
+      "end": 26985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-e136faab81ccd27a",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 37200,
+      "entry": 37200.0,
+      "exit": 37785.65,
+      "start": 36300.0,
+      "end": 37785.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-5861220546df21b9",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 45000,
+      "entry": 45000.0,
+      "exit": 45585.65,
+      "start": 44100.0,
+      "end": 45585.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-5d41deb2a6db6b82",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 48300,
+      "entry": 48300.0,
+      "exit": 48885.65,
+      "start": 47400.0,
+      "end": 48885.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-feace11f33225065",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 51300,
+      "entry": 51300.0,
+      "exit": 51885.65,
+      "start": 50400.0,
+      "end": 51885.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-798e2ee71e649bfc",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 54900,
+      "entry": 54900.0,
+      "exit": 55485.65,
+      "start": 54000.0,
+      "end": 55485.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-f24dadfcff1deeb0",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 62400,
+      "entry": 62400.0,
+      "exit": 62985.65,
+      "start": 61500.0,
+      "end": 62985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-25134e5da9567e1f",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 68400,
+      "entry": 68400.0,
+      "exit": 68985.65,
+      "start": 67500.0,
+      "end": 68985.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-ce297fc9d6ba8385",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-f4516aec1f6eea45",
+      "days": [
+        6
+      ],
+      "departure": 80700,
+      "entry": 80700.0,
+      "exit": 81285.65,
+      "start": 79800.0,
+      "end": 81285.65,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-411b4370debefa36",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12507.7,
+        "before_seconds": 0.0,
+        "after_seconds": 911.34,
+        "routing_digest": "7f1fc504ecb729b49b9dd1d80bba20bccc6766e37dd69caa92f63fc2feda6020",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-133f8a06624e7225",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 18000,
+      "entry": 18918.2,
+      "exit": 19436.51,
+      "start": 18918.2,
+      "end": 20336.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-e8167320014fd1e9",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 22800,
+      "entry": 23718.2,
+      "exit": 24236.51,
+      "start": 23718.2,
+      "end": 25136.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-e760bb09018a089a",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 32400,
+      "entry": 33318.2,
+      "exit": 33836.51,
+      "start": 33318.2,
+      "end": 34736.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-deeda8802ce5d15a",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 42600,
+      "entry": 43518.2,
+      "exit": 44036.51,
+      "start": 43518.2,
+      "end": 44936.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-87f7537cb0c50ca3",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 47100,
+      "entry": 48018.2,
+      "exit": 48536.51,
+      "start": 48018.2,
+      "end": 49436.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-4ba636acd8523b0d",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 50700,
+      "entry": 51618.2,
+      "exit": 52136.51,
+      "start": 51618.2,
+      "end": 53036.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-9c22b5fdc5abf6e5",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 53100,
+      "entry": 54018.2,
+      "exit": 54536.51,
+      "start": 54018.2,
+      "end": 55436.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-eeec715a9ff08531",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 59400,
+      "entry": 60318.2,
+      "exit": 60836.51,
+      "start": 60318.2,
+      "end": 61736.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-00a8eeb1d42250dc",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 64800,
+      "entry": 65718.2,
+      "exit": 66236.51,
+      "start": 65718.2,
+      "end": 67136.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d99a39bdb9b18dbe",
+      "route_id": "banja-bresnica",
+      "name": "Vranje — Bresnica — Vranjska Banja",
+      "shape_id": "shape-562fe3c1541d7073",
+      "days": [
+        6
+      ],
+      "departure": 76500,
+      "entry": 77418.2,
+      "exit": 77936.51,
+      "start": 77418.2,
+      "end": 78836.51,
+      "origin_id": "place-411b4370debefa36",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 12002.1,
+        "before_seconds": 918.2,
+        "after_seconds": 0.0,
+        "routing_digest": "0f1aa22ad6987201599684c76fc0cb2b55f5253c425ecf7d8b3545bfceced7c8",
+        "attachments": [
+          {
+            "place_id": "place-411b4370debefa36",
+            "lon": 21.998264,
+            "lat": 42.554535,
+            "distance": 41.99837674
+          },
+          {
+            "place_id": "place-07ee7c4f14c9e96e",
+            "lon": 21.961902,
+            "lat": 42.56946,
+            "distance": 9.844454636
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
     {
       "id": "departure-b035205925ed706e",
       "route_id": "barelic",
@@ -15311,6 +18251,687 @@
             "lon": 21.899854,
             "lat": 42.544414,
             "distance": 9.136891045
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-07918dcfb0a14a23",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-78aac3d4a4f3c7cd",
+      "days": [
+        5
+      ],
+      "departure": 22200,
+      "entry": 22200.0,
+      "exit": 22600.39,
+      "start": 21300.0,
+      "end": 22600.39,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-875a7173e91150d4",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 21831.5,
+        "before_seconds": 0.0,
+        "after_seconds": 2209.35,
+        "routing_digest": "5fe5c1757f6834f42e258160b3b7dec6b5087cb830e2210f36a80a1d53a4576f",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-8ef765493c72ebfc",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-78aac3d4a4f3c7cd",
+      "days": [
+        5
+      ],
+      "departure": 43200,
+      "entry": 43200.0,
+      "exit": 43600.39,
+      "start": 42300.0,
+      "end": 43600.39,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-875a7173e91150d4",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 21831.5,
+        "before_seconds": 0.0,
+        "after_seconds": 2209.35,
+        "routing_digest": "5fe5c1757f6834f42e258160b3b7dec6b5087cb830e2210f36a80a1d53a4576f",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-d6f9340fed12087f",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-78aac3d4a4f3c7cd",
+      "days": [
+        5
+      ],
+      "departure": 52200,
+      "entry": 52200.0,
+      "exit": 52600.39,
+      "start": 51300.0,
+      "end": 52600.39,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-875a7173e91150d4",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 21831.5,
+        "before_seconds": 0.0,
+        "after_seconds": 2209.35,
+        "routing_digest": "5fe5c1757f6834f42e258160b3b7dec6b5087cb830e2210f36a80a1d53a4576f",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-6ea7c1a2a17217f9",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        5
+      ],
+      "departure": 17400,
+      "entry": 19699.05,
+      "exit": 20084.31,
+      "start": 19699.05,
+      "end": 20984.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-2fdbb001207a84a2",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        5
+      ],
+      "departure": 25200,
+      "entry": 27499.05,
+      "exit": 27884.31,
+      "start": 27499.05,
+      "end": 28784.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-bd6d18a12a0047db",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        5
+      ],
+      "departure": 46200,
+      "entry": 48499.05,
+      "exit": 48884.31,
+      "start": 48499.05,
+      "end": 49784.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-a89428ae1bcfd998",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-78aac3d4a4f3c7cd",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 22200,
+      "entry": 22200.0,
+      "exit": 22600.39,
+      "start": 21300.0,
+      "end": 22600.39,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-875a7173e91150d4",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 21831.5,
+        "before_seconds": 0.0,
+        "after_seconds": 2209.35,
+        "routing_digest": "5fe5c1757f6834f42e258160b3b7dec6b5087cb830e2210f36a80a1d53a4576f",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-4fe675d4e4b7b663",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-78aac3d4a4f3c7cd",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 43200,
+      "entry": 43200.0,
+      "exit": 43600.39,
+      "start": 42300.0,
+      "end": 43600.39,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-875a7173e91150d4",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 21831.5,
+        "before_seconds": 0.0,
+        "after_seconds": 2209.35,
+        "routing_digest": "5fe5c1757f6834f42e258160b3b7dec6b5087cb830e2210f36a80a1d53a4576f",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-a9de1854f15e8e69",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-78aac3d4a4f3c7cd",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 52200,
+      "entry": 52200.0,
+      "exit": 52600.39,
+      "start": 51300.0,
+      "end": 52600.39,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-875a7173e91150d4",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 21831.5,
+        "before_seconds": 0.0,
+        "after_seconds": 2209.35,
+        "routing_digest": "5fe5c1757f6834f42e258160b3b7dec6b5087cb830e2210f36a80a1d53a4576f",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-0e1c1d9d68908b1c",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-78aac3d4a4f3c7cd",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 72000,
+      "entry": 72000.0,
+      "exit": 72400.39,
+      "start": 71100.0,
+      "end": 72400.39,
+      "origin_id": "station-vranje-beogradska",
+      "destination_id": "place-875a7173e91150d4",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 21831.5,
+        "before_seconds": 0.0,
+        "after_seconds": 2209.35,
+        "routing_digest": "5fe5c1757f6834f42e258160b3b7dec6b5087cb830e2210f36a80a1d53a4576f",
+        "attachments": [
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-6030c6ffb1e70c70",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 17400,
+      "entry": 19699.05,
+      "exit": 20084.31,
+      "start": 19699.05,
+      "end": 20984.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-86d59f45615336c6",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 25200,
+      "entry": 27499.05,
+      "exit": 27884.31,
+      "start": 27499.05,
+      "end": 28784.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-09e56b7f5cc19605",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 46200,
+      "entry": 48499.05,
+      "exit": 48884.31,
+      "start": 48499.05,
+      "end": 49784.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-94389c835d73ca6c",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 74100,
+      "entry": 76399.05,
+      "exit": 76784.31,
+      "start": 76399.05,
+      "end": 77684.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
+          }
+        ]
+      }
+    },
+    {
+      "id": "departure-10daf7bd47740784",
+      "route_id": "bustranje",
+      "name": "Vranje — Ristovac — Buštranje",
+      "shape_id": "shape-00fafaa3a5f9a037",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "departure": 83400,
+      "entry": 85699.05,
+      "exit": 86084.31,
+      "start": 85699.05,
+      "end": 86984.31,
+      "origin_id": "place-875a7173e91150d4",
+      "destination_id": "station-vranje-beogradska",
+      "estimated": true,
+      "estimate": {
+        "full_distance": 22454.1,
+        "before_seconds": 2299.05,
+        "after_seconds": 0.0,
+        "routing_digest": "ead121ff4a280a282817d9d9ac4f3c3b6ab3736336ccb3a3dfb6f94b2b368a3e",
+        "attachments": [
+          {
+            "place_id": "place-875a7173e91150d4",
+            "lon": 21.920298,
+            "lat": 42.425714,
+            "distance": 13.28181744
+          },
+          {
+            "place_id": "place-5d0110c50fbac758",
+            "lon": 21.842812,
+            "lat": 42.468619,
+            "distance": 2.933710762
+          },
+          {
+            "place_id": "station-vranje-beogradska",
+            "lon": 21.897346,
+            "lat": 42.551707,
+            "distance": 5.198946064
           }
         ]
       }
@@ -24896,366 +28517,6 @@
   ],
   "excluded": [
     {
-      "id": "departure-68a13b64493e9be1",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-db5bc986d28ba8c8",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-1a7196914be5b34e",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-1801bef67f26b4c2",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-384a189de96cf663",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-bc1eb5705fadf5d4",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-98a949710bced0cb",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-d0558da9e2d2d855",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-82569e80f5a22abf",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-2f88b9e5b07f35dc",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-d3eb9527a2c38367",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-94c852cbb9992c82",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-5b43d7834975d63c",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-0b74fc70f569856c",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-a8b2a3acf2de366f",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-cc5d3eca9bd7dc62",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-ce40c25f6cc2278d",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-42284454609c5a32",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-0e8d59f16994e9a0",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-e5f6f36a7cd28c3e",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-d6a018cd1d1bfe7d",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-0a50bddee917f5c3",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-8449c939fb55cba9",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-c8534308948be065",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-995a12d8033071b1",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-1756911a3973023e",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-ed7cb243cf2022e9",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-87992206cdb16688",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-dcfea39fb08f0fa1",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-0e334fe8b4476d5d",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-bdabf0ca6d89142d",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-f5d41576eba72e3b",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-614c2f8e0594e440",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-548a3738165ecadc",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-002dbeafac22e8d0",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-6339069a4a729743",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-4f127fac6a1063b7",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-4d2ec1db6b8a6695",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-0df3aea418cf8bf4",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-add64640f3421d4d",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-c9973a4e4ec45f8e",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-874de3e7f1d4255d",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-5bb0084e764627bf",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-b893118d77eb9b5a",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-6480c30c14272864",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-6d1ce5aaf408d1b7",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-20b707f6a0fab5c5",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-b895557e9db22864",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-dbf8f1ce68dd3773",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-898c990d55d2c643",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-b0c2c5facf7d5bbb",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-8d7106c3f76f363e",
-      "route_id": "banja",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36"
-    },
-    {
-      "id": "departure-b3200c8e97b30b3d",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-abdb1ff336e85bc0",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-e136faab81ccd27a",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-5861220546df21b9",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-5d41deb2a6db6b82",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-feace11f33225065",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-798e2ee71e649bfc",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-f24dadfcff1deeb0",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-25134e5da9567e1f",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-ce297fc9d6ba8385",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-07ee7c4f14c9e96e, place-411b4370debefa36"
-    },
-    {
-      "id": "departure-133f8a06624e7225",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-e8167320014fd1e9",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-e760bb09018a089a",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-deeda8802ce5d15a",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-87f7537cb0c50ca3",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-4ba636acd8523b0d",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-9c22b5fdc5abf6e5",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-eeec715a9ff08531",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-00a8eeb1d42250dc",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
-      "id": "departure-d99a39bdb9b18dbe",
-      "route_id": "banja-bresnica",
-      "reason": "Unverified boarding point or waypoint: place-411b4370debefa36, place-07ee7c4f14c9e96e"
-    },
-    {
       "id": "departure-f1b8425a6a93de67",
       "route_id": "bunusevac",
       "reason": "Unverified boarding point or waypoint: place-76299446fca92122, place-61e3da2fb657e419"
@@ -25266,234 +28527,159 @@
       "reason": "Unverified boarding point or waypoint: place-61e3da2fb657e419, place-76299446fca92122"
     },
     {
-      "id": "departure-07918dcfb0a14a23",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-8ef765493c72ebfc",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-d6f9340fed12087f",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-6ea7c1a2a17217f9",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-2fdbb001207a84a2",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-bd6d18a12a0047db",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-a89428ae1bcfd998",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-4fe675d4e4b7b663",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-a9de1854f15e8e69",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-0e1c1d9d68908b1c",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-6030c6ffb1e70c70",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-86d59f45615336c6",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-09e56b7f5cc19605",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-94389c835d73ca6c",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
-      "id": "departure-10daf7bd47740784",
-      "route_id": "bustranje",
-      "reason": "Unverified boarding point or waypoint: place-875a7173e91150d4"
-    },
-    {
       "id": "departure-450a5da48f43cf27",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-9327662453b8012f",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-eedeb51c28276f47",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-1be68fc286975966",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-38e2d9164eee31ce",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-795d84a738f242ea",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-474e0a93daeea482",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-cb76613ebbee2c8c",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-c1e3703df1cde2aa",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-e262b9f07e314b1c",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-b2b4e6769540bbb3",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-42cc01abb1f7b36e",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-fa850abef74bb4da",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-0dfafae84baf4d4d",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-e6685c3f0e63fcd4",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-22fb66d31235f1a4",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-0334102f0e1c0c76",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-2a76354de023e783",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-cf2db867a06074af",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-cb6575af23109cb4",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-7beeac36c7fbbd95",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-34c7c234aa2c6cb9",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-75d679e6dfe4fccf",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-53e97450a80342ea",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-a9dc19888adac97f",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-e1971d45ea54b5c9",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-0caf44715deba3cf",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-6b14317871313670",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-afdeda4f0414e6b6",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-476de11eb750861b",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-10d25173c55a17ad",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-2f1f82aa80d53245",
@@ -25503,62 +28689,62 @@
     {
       "id": "departure-aec9111b9cd3d487",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-3cbfcb277626571f",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d, place-076911f57b2ad219"
+      "reason": "Unverified boarding point or waypoint: place-5732a37b67877476, place-14210f32a1c0823d"
     },
     {
       "id": "departure-ee01133850f07d7b",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-9db19b3e3809c586",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-cf6d4d2b30de72f8",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-30d92224e79187ca",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-04c8af753024812a",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-1a1713d89ab48563",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-0291f57960124fe1",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-f59c134a1bc7985e",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-7e619b44ffc4b9a7",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-f2517b539d85b2be",
       "route_id": "cukovac",
-      "reason": "Unverified boarding point or waypoint: place-076911f57b2ad219, place-14210f32a1c0823d, place-5732a37b67877476"
+      "reason": "Unverified boarding point or waypoint: place-14210f32a1c0823d, place-5732a37b67877476"
     },
     {
       "id": "departure-bd72fe72c0625717",
@@ -26416,5 +29602,5 @@
       ]
     ]
   },
-  "snapshot_id": "e6f5c110f141061132bd431e2acc9171a0c7f31101c7492198aab926945df88f"
+  "snapshot_id": "48229f74d5bef4dbe102cacf142aa09b0d0149c2e67237ff97eb3088eb77289d"
 }

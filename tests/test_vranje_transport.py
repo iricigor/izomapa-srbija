@@ -70,6 +70,28 @@ class TransportTest(unittest.TestCase):
         trip = self.compile()['trips'][0]
         self.assertEqual(trip['end'] - trip['exit'], 900)
 
+    def test_locate_prefers_nearest_village_and_cyrillic_retry(self):
+        from nastroje.vranje_transport import cyrillic, locate
+
+        def item(osm_id, name, lat, lon, osm_type='relation'):
+            return {'osm_id': osm_id, 'osm_type': osm_type, 'name': name, 'namedetails': {}, 'category': 'boundary',
+                    'lat': str(lat), 'lon': str(lon)}
+        self.assertEqual(cyrillic('Gornji Vrtogoš'), 'горњи вртогош')
+        responses = {'Bresnica': [item(1, 'Бресница', 42.5694, 21.962), item(2, 'Бресница', 42.4422, 22.4678)],
+                     'Vranjska Banja': [item(3, 'Градска општина Врањска Бања', 42.5469, 22.0017),
+                                        item(4, 'Врањска Бања', 42.5542, 21.9986)],
+                     'Selo': [item(5, 'Село', 42.60, 21.90), item(6, 'Село', 42.50, 21.90)],
+                     'горњи вртогош': [item(7, 'Горњи Вртогош', 42.57, 21.85)]}
+
+        class Fake:
+            def get(self, url):
+                from urllib.parse import parse_qs, urlparse
+                return responses.get(parse_qs(urlparse(url).query)['q'][0].rsplit(',', 1)[0], [])
+        self.assertIn('/relation/1', locate({'name': 'Bresnica'}, Fake())['source'])
+        self.assertIn('/relation/4', locate({'name': 'Vranjska Banja'}, Fake())['source'])
+        self.assertIsNone(locate({'name': 'Selo'}, Fake()))
+        self.assertIn('/relation/7', locate({'name': 'Gornji Vrtogoš'}, Fake())['source'])
+
     def test_building_crossing_is_accounted_even_on_first_route(self):
         data = self.compile(buildings=shapely.box(3, -2, 6, 2))
         self.assertFalse(data['trips'])
